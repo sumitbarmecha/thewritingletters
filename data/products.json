@@ -1,0 +1,1801 @@
+{
+  "products": [
+    {
+      "handle": "personalized-coffee-mug",
+      "title": "Personalized Coffee Mug",
+      "description": "<p>Beautiful enough to display, and personal enough to sip from every morning. Our hand-engraved premium coffee mugs can be personalized with your names, initials, or dual monograms — turning your daily brew into a piece of timeless charm. </p>",
+      "collections": [
+        "engraved-gifts",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_3370.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Personalized Coffee Mug"
+        },
+        {
+          "src": "assets/images/products/IMG_7033.png",
+          "width": 2266,
+          "height": 2266,
+          "alt": "Personalized Coffee Mug"
+        },
+        {
+          "src": "assets/images/products/554922076_18073913513328292_4088952290678894396_n.jpg",
+          "width": 1333,
+          "height": 1333,
+          "alt": "Personalized Coffee Mug"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_3370.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Personalized Coffee Mug"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_7033.png",
+          "width": 2266,
+          "height": 2266,
+          "alt": "Personalized Coffee Mug"
+        },
+        {
+          "type": "video",
+          "src": "assets/videos/731bdb5e68b34a3e87b477778dddea64.mp4",
+          "poster": "assets/images/products/731bdb5e68b34a3e87b477778dddea64.thumbnail.0000000000.jpg",
+          "width": 1080,
+          "height": 1920,
+          "alt": "Personalized Coffee Mug"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/554922076_18073913513328292_4088952290678894396_n.jpg",
+          "width": 1333,
+          "height": 1333,
+          "alt": "Personalized Coffee Mug"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedMugs"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/videos/731bdb5e68b34a3e87b477778dddea64.mp4",
+          "poster": "assets/images/products/731bdb5e68b34a3e87b477778dddea64.thumbnail.0000000000.jpg",
+          "width": 1080,
+          "height": 1920,
+          "alt": "Personalized Coffee Mug"
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066863754\",\"gid://shopify/Metaobject/115066896522\",\"gid://shopify/Metaobject/115066929290\"]"
+        },
+        "shopify.drinkware-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066830986\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T11:38:22Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "signature-wine-glass",
+      "title": "Signature Wine Glass",
+      "description": "<p>Engraved for moments that matter — this fine glass features etching that reflects taste and emotion. A timeless keepsake for wine lovers and memorable evenings.</p>",
+      "collections": [
+        "engraved-gifts",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/500949845_2566867983650309_379713342418934021_n.jpg",
+          "width": 1810,
+          "height": 1810,
+          "alt": "Signature Wine Glass"
+        },
+        {
+          "src": "assets/images/products/476814753_18051273821328292_3733274003896649062_n.jpg",
+          "width": 1829,
+          "height": 1829,
+          "alt": "Signature Wine Glass"
+        },
+        {
+          "src": "assets/images/products/500728760_1761952174664477_7218361277634501983_n.jpg",
+          "width": 1002,
+          "height": 1002,
+          "alt": "Signature Wine Glass"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/500949845_2566867983650309_379713342418934021_n.jpg",
+          "width": 1810,
+          "height": 1810,
+          "alt": "Signature Wine Glass"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/476814753_18051273821328292_3733274003896649062_n.jpg",
+          "width": 1829,
+          "height": 1829,
+          "alt": "Signature Wine Glass"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/500728760_1761952174664477_7218361277634501983_n.jpg",
+          "width": 1002,
+          "height": 1002,
+          "alt": "Signature Wine Glass"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedWineGlass"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115068010634\",\"gid://shopify/Metaobject/115066896522\"]"
+        },
+        "shopify.drinkware-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115067977866\"]"
+        },
+        "shopify.style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115068108938\",\"gid://shopify/Metaobject/115068141706\"]"
+        },
+        "shopify.drinkware-shape": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115068043402\",\"gid://shopify/Metaobject/115068076170\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T11:42:54Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "custom-whisky-glass",
+      "title": "Custom Whisky Glass",
+      "description": "<p>Raise a toast with sophistication. This engraved whisky glass brings a personalized twist to every pour. A perfect one for collectors, connoisseurs, or gifting moments that matter.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/353074929_2100544390285531_3406088091097339887_n.jpg",
+          "width": 1346,
+          "height": 1346,
+          "alt": "Custom Whisky Glass"
+        },
+        {
+          "src": "assets/images/products/IMG_5032.jpg",
+          "width": 2306,
+          "height": 2306,
+          "alt": "Custom Whisky Glass"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/353074929_2100544390285531_3406088091097339887_n.jpg",
+          "width": 1346,
+          "height": 1346,
+          "alt": "Custom Whisky Glass"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_5032.jpg",
+          "width": 2306,
+          "height": 2306,
+          "alt": "Custom Whisky Glass"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066896522\"]"
+        },
+        "shopify.drinkware-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115067977866\"]"
+        },
+        "shopify.style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115068108938\",\"gid://shopify/Metaobject/115068141706\"]"
+        },
+        "shopify.drinkware-shape": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115068043402\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T11:45:53Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "engraved-shot-glass",
+      "title": "Engraved Shot Glass",
+      "description": "<p>Compact yet meaningful. Our personalized shot glasses turn every celebration into a memory. Perfect for parties, keepsakes, or gifting milestones.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/498538666_1341165540505834_2323639762940738061_n.jpg",
+          "width": 1823,
+          "height": 1823,
+          "alt": "Engraved Shot Glass"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/498538666_1341165540505834_2323639762940738061_n.jpg",
+          "width": 1823,
+          "height": 1823,
+          "alt": "Engraved Shot Glass"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedShot"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115068010634\"]"
+        },
+        "shopify.drinkware-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115067977866\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T11:50:09Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "perfume-bottle-engraving",
+      "title": "Perfume Bottle Engraving",
+      "description": "<p>Transform luxury fragrances into personal treasures. Add a name, date, or message to your perfume bottle making every scent uniquely yours.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_9527.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Perfume Bottle Engraving"
+        },
+        {
+          "src": "assets/images/products/IMG_3318.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Perfume Bottle Engraving"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_9527.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Perfume Bottle Engraving"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_3318.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Perfume Bottle Engraving"
+        },
+        {
+          "type": "video",
+          "src": "assets/videos/567baa9794de401c83b1514858d975c2.mp4",
+          "poster": "assets/images/products/567baa9794de401c83b1514858d975c2.thumbnail.0000000000.jpg",
+          "width": 1080,
+          "height": 1920,
+          "alt": "Perfume Bottle Engraving"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedPerfumes"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/videos/567baa9794de401c83b1514858d975c2.mp4",
+          "poster": "assets/images/products/567baa9794de401c83b1514858d975c2.thumbnail.0000000000.jpg",
+          "width": 1080,
+          "height": 1920,
+          "alt": "Perfume Bottle Engraving"
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T11:52:53Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "engraved-jewelry-trinket-box",
+      "title": "Engraved jewellery  Box",
+      "description": "<p>Our hand-engraved jewellery glass box can be customised in calligraphy or art illustrations, designed as per your style and vibe. A little box that holds not just jewellery, but emotions, memories, and your personal touch.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/527351001_18068203148328292_1510298496829935610_n.jpg",
+          "width": 1813,
+          "height": 1813,
+          "alt": "Engraved jewellery  Box"
+        },
+        {
+          "src": "assets/images/products/502051745_9722077207911293_8668841796494197283_n.jpg",
+          "width": 1846,
+          "height": 1846,
+          "alt": "Engraved jewellery  Box"
+        },
+        {
+          "src": "assets/images/products/503262781_1775158919766316_6654201926276185276_n.jpg",
+          "width": 1840,
+          "height": 1840,
+          "alt": "Engraved jewellery  Box"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/527351001_18068203148328292_1510298496829935610_n.jpg",
+          "width": 1813,
+          "height": 1813,
+          "alt": "Engraved jewellery  Box"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/502051745_9722077207911293_8668841796494197283_n.jpg",
+          "width": 1846,
+          "height": 1846,
+          "alt": "Engraved jewellery  Box"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/503262781_1775158919766316_6654201926276185276_n.jpg",
+          "width": 1840,
+          "height": 1840,
+          "alt": "Engraved jewellery  Box"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedGlassBox"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T11:56:20Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "golden-glare-champagne-flute",
+      "title": "Golden Glare Champagne Flutes",
+      "description": "<p>Celebrate love, milestones, and memories with our hand engraved champagne flutes. Your names, initials, or special dates delicately engraved by hand making it uniquely yours for your most cherished moments.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/503045071_710935538288827_4062554884498872866_n.jpg",
+          "width": 1806,
+          "height": 1806,
+          "alt": "Golden Glare Champagne Flutes"
+        },
+        {
+          "src": "assets/images/products/497447276_18060010850328292_631427988655512807_n.jpg",
+          "width": 1803,
+          "height": 1803,
+          "alt": "Golden Glare Champagne Flutes"
+        },
+        {
+          "src": "assets/images/products/467974096_18042663065328292_2711299629768916755_n.jpg",
+          "width": 1354,
+          "height": 1354,
+          "alt": "Golden Glare Champagne Flutes"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/503045071_710935538288827_4062554884498872866_n.jpg",
+          "width": 1806,
+          "height": 1806,
+          "alt": "Golden Glare Champagne Flutes"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/497447276_18060010850328292_631427988655512807_n.jpg",
+          "width": 1803,
+          "height": 1803,
+          "alt": "Golden Glare Champagne Flutes"
+        },
+        {
+          "type": "video",
+          "src": "assets/videos/16a134fec45341cd852ad1707db15d0c.mp4",
+          "poster": "assets/images/products/16a134fec45341cd852ad1707db15d0c.thumbnail.0000000000.jpg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Golden Glare Champagne Flutes"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/467974096_18042663065328292_2711299629768916755_n.jpg",
+          "width": 1354,
+          "height": 1354,
+          "alt": "Golden Glare Champagne Flutes"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedChampagneFlute",
+        "engravedGifts"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/videos/16a134fec45341cd852ad1707db15d0c.mp4",
+          "poster": "assets/images/products/16a134fec45341cd852ad1707db15d0c.thumbnail.0000000000.jpg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Golden Glare Champagne Flutes"
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T12:02:27Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "personalized-beer-mug",
+      "title": "Personalized Beer Mugs",
+      "description": "<p data-start=\"1563\" data-end=\"1728\">Raise your spirits with engraved beer mugs that bring personality to every sip. A must have for beer lovers and celebration seekers.</p>\n<p data-start=\"1730\" data-end=\"1889\"> </p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/347237749_1305340393731648_700501220170785325_n.jpg",
+          "width": 1349,
+          "height": 1349,
+          "alt": "Personalized Beer Mugs"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/347237749_1305340393731648_700501220170785325_n.jpg",
+          "width": 1349,
+          "height": 1349,
+          "alt": "Personalized Beer Mugs"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedMiniJewelryCase"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115069124746\"]"
+        },
+        "shopify.drinkware-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066830986\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T12:05:13Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "engraved-tea-cup",
+      "title": "Engraved Tea Cup",
+      "description": "<p>Every sip feels warmer when you know it is engraved by hand. Made just for you as unique as you. </p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/527306584_18067814081328292_8113438880923988610_n.jpg",
+          "width": 1821,
+          "height": 1821,
+          "alt": "Engraved Tea Cup"
+        },
+        {
+          "src": "assets/images/products/496500155_18059787776328292_3893876423681524860_n.jpg",
+          "width": 1801,
+          "height": 1801,
+          "alt": "Engraved Tea Cup"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/527306584_18067814081328292_8113438880923988610_n.jpg",
+          "width": 1821,
+          "height": 1821,
+          "alt": "Engraved Tea Cup"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/496500155_18059787776328292_3893876423681524860_n.jpg",
+          "width": 1801,
+          "height": 1801,
+          "alt": "Engraved Tea Cup"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "engravedTeaCups"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115069124746\",\"gid://shopify/Metaobject/115069321354\"]"
+        },
+        "shopify.drinkware-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066830986\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T12:07:50Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "wooden-nameplate",
+      "title": "Wooden Nameplate",
+      "description": "<p>Add a rustic charm to your home or workspace with this handcrafted wooden nameplate.</p>",
+      "collections": [
+        "signage-nameplates"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/348634105_966258054524264_2746092318850988112_n.jpg",
+          "width": 1326,
+          "height": 1326,
+          "alt": "Wooden Nameplate"
+        },
+        {
+          "src": "assets/images/products/IMG_0496.heic",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Wooden Nameplate"
+        },
+        {
+          "src": "assets/images/products/WhatsAppImage2025-12-05at22.59.31_4856436d.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Wooden Nameplate"
+        },
+        {
+          "src": "assets/images/products/WhatsAppImage2025-12-05at22.59.29_87b105bf.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Wooden Nameplate"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/348634105_966258054524264_2746092318850988112_n.jpg",
+          "width": 1326,
+          "height": 1326,
+          "alt": "Wooden Nameplate"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_0496.heic",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Wooden Nameplate"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsAppImage2025-12-05at22.59.31_4856436d.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Wooden Nameplate"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsAppImage2025-12-05at22.59.29_87b105bf.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Wooden Nameplate"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "namePlates"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115069321354\"]"
+        },
+        "shopify.decoration-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115069517962\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T12:18:00Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "glass-frame-invite",
+      "title": "Glass Frame Invite",
+      "description": "<p>An artistic wedding invite for your special guests. Glass frame invitations with precision for those who value design and sentiment.</p>",
+      "collections": [
+        "wedding-invites",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_6412.avif",
+          "width": 3645,
+          "height": 3645,
+          "alt": "Glass Frame Invite"
+        },
+        {
+          "src": "assets/images/products/542233529_18071211050328292_1465000211727077072_n.jpg",
+          "width": 1795,
+          "height": 1795,
+          "alt": "Glass Frame Invite"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_6412.avif",
+          "width": 3645,
+          "height": 3645,
+          "alt": "Glass Frame Invite"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/542233529_18071211050328292_1465000211727077072_n.jpg",
+          "width": 1795,
+          "height": 1795,
+          "alt": "Glass Frame Invite"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "GlassFrameInvites",
+        "weddingInvites"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.celebration-type": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073908874\"]"
+        },
+        "shopify.item-style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073974410\",\"gid://shopify/Metaobject/115074039946\"]"
+        },
+        "shopify.card-format": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073876106\"]"
+        },
+        "shopify.invitation-personalization-design": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073941642\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T13:24:40Z",
+      "updatedAt": "2026-02-08T10:55:28Z"
+    },
+    {
+      "handle": "letter-in-envelope",
+      "title": "Letter in Envelope",
+      "description": "<p>Timeless expression in its purest form. A hand-penned letter sealed beautifully in a  envelope.</p>",
+      "collections": [
+        "handwritten-letters",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_3032.avif",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Letter in Envelope"
+        },
+        {
+          "src": "assets/images/products/IMG_2448.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Letter in Envelope"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_3032.avif",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Letter in Envelope"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_2448.avif",
+          "width": 2268,
+          "height": 4032,
+          "alt": "Letter in Envelope"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "handwrittenLetter",
+        "letterInEnvelope"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.item-style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074105482\",\"gid://shopify/Metaobject/115073974410\"]"
+        },
+        "shopify.personalization-design": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074138250\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T13:26:59Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "scroll-box-letter",
+      "title": "Scroll Box Letter",
+      "description": "<p data-start=\"3137\" data-end=\"3272\">A keepsake beautifully calligraphed and royally enclosed in a golden glass scroll box.</p>\n<p data-start=\"3137\" data-end=\"3272\"> </p>",
+      "collections": [
+        "handwritten-letters",
+        "floral-art-1",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_3757.avif",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Scroll Box Letter"
+        },
+        {
+          "src": "assets/images/products/561356922_18075739163328292_4319780728863435790_n.jpg",
+          "width": 1339,
+          "height": 1339,
+          "alt": "Scroll Box Letter"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_3757.avif",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Scroll Box Letter"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/561356922_18075739163328292_4319780728863435790_n.jpg",
+          "width": 1339,
+          "height": 1339,
+          "alt": "Scroll Box Letter"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "floralArt",
+        "handwrittenLetter",
+        "scrollBoxLetter"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066929290\"]"
+        },
+        "shopify.decoration-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074564234\",\"gid://shopify/Metaobject/115074629770\"]"
+        },
+        "shopify.theme": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074597002\",\"gid://shopify/Metaobject/115074695306\"]"
+        },
+        "shopify.mounting-hardware": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074662538\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T13:29:33Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "foiled-bag-tags",
+      "title": "Foiled Bag Tags",
+      "description": "<p>A little gold and a lot of you that radiates  luxury. Bag tags that carry your charm everywhere you go.</p>",
+      "collections": [
+        "gold-foiling-items"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_7044.avif",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Foiled Bag Tags"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_7044.avif",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Foiled Bag Tags"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "foiledBagTags",
+        "goldFoiling"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T13:30:45Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "foiled-diary",
+      "title": "Foiled Diary",
+      "description": "<p>Gold-foiled diaries personalized as per your choice of line art or calligraphed name. A diary for thoughts worth treasuring. </p>",
+      "collections": [
+        "gold-foiling-items",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/475420329_18052647908328292_3489654255105113968_n.jpg",
+          "width": 1832,
+          "height": 1832,
+          "alt": "Foiled Diary"
+        },
+        {
+          "src": "assets/images/products/503026617_1051771583555982_6242563897892881139_n.jpg",
+          "width": 1836,
+          "height": 1836,
+          "alt": "Foiled Diary"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/475420329_18052647908328292_3489654255105113968_n.jpg",
+          "width": 1832,
+          "height": 1832,
+          "alt": "Foiled Diary"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/503026617_1051771583555982_6242563897892881139_n.jpg",
+          "width": 1836,
+          "height": 1836,
+          "alt": "Foiled Diary"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "goldFoiling"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066896522\",\"gid://shopify/Metaobject/115075219594\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T13:33:54Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "engraved-scroll-box-invitation",
+      "title": "Engraved Scroll Box Invitation",
+      "description": "<p>Classic and elegant engraved glass boxes that make every wedding invite a personalized beauty.</p>",
+      "collections": [
+        "engraved-gifts",
+        "wedding-invites"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_3757.avif",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Engraved Scroll Box Invitation"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_3757.avif",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Engraved Scroll Box Invitation"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts",
+        "scrollBoxInvitation",
+        "weddingInvites"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.card-format": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073876106\"]"
+        },
+        "shopify.celebration-type": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073908874\"]"
+        },
+        "shopify.invitation-personalization-design": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073941642\"]"
+        },
+        "shopify.item-style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073974410\",\"gid://shopify/Metaobject/115074007178\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-23T13:47:40Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "acrylic-nameplate",
+      "title": "Acrylic Nameplate",
+      "description": "<p>Add a creative charm to your home or workspace with acrylic nameplates.</p>",
+      "collections": [
+        "signage-nameplates"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_1817.jpg",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Acrylic Nameplate"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_1817.jpg",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Acrylic Nameplate"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "namePlates"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T07:21:51Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "glass-nameplate",
+      "title": "Glass Nameplate",
+      "description": "<p>A clear statement of identity. Artfully made on a premium glass, this nameplate blends sophistication of calligraphy and strength. A perfect one for homes, studios, or offices that value design and detail.</p>",
+      "collections": [
+        "signage-nameplates"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/glass_nameplate.jpg",
+          "width": 2369,
+          "height": 2369,
+          "alt": "Glass Nameplate"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/glass_nameplate.jpg",
+          "width": 2369,
+          "height": 2369,
+          "alt": "Glass Nameplate"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "namePlates"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T07:23:32Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "wooden-box-wedding-invites",
+      "title": "Wooden Box Wedding Invites",
+      "description": "<p>In a world that rushes, these invites pause time. Handwritten in English or Devanagari they carry warmth, intention, and a touch of art, a gesture your guests will truly feel.</p>",
+      "collections": [
+        "wedding-invites"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/470901844_18046361714328292_7414256367330453687_n.jpg",
+          "width": 1837,
+          "height": 1837,
+          "alt": "Wooden Box Wedding Invites"
+        },
+        {
+          "src": "assets/images/products/IMG_4793.jpg",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Wooden Box Wedding Invites"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/470901844_18046361714328292_7414256367330453687_n.jpg",
+          "width": 1837,
+          "height": 1837,
+          "alt": "Wooden Box Wedding Invites"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_4793.jpg",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Wooden Box Wedding Invites"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "weddingInvites"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.celebration-type": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073908874\"]"
+        },
+        "shopify.item-style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073974410\",\"gid://shopify/Metaobject/115307085962\"]"
+        },
+        "shopify.invitation-personalization-design": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115073941642\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T09:26:27Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "handpainted-beauty",
+      "title": "Floral art frame",
+      "description": "<p>Where calligraphy tells your story and florals add the charm, provide us with your words and favorite flowers, and we’ll create a frame-worthy piece of art.</p>",
+      "collections": [
+        "floral-art-1"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_4314.avif",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Floral art frame"
+        },
+        {
+          "src": "assets/images/products/IMG_4312.jpg",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Floral art frame"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_4314.avif",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Floral art frame"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_4312.jpg",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Floral art frame"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "floralArt"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066929290\"]"
+        },
+        "shopify.theme": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074695306\",\"gid://shopify/Metaobject/115308069002\"]"
+        },
+        "shopify.artwork-frame-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115308101770\"]"
+        },
+        "shopify.frame-style": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115308003466\",\"gid://shopify/Metaobject/115308036234\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T09:57:55Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "metallic-waterbottles",
+      "title": "Metallic waterbottles",
+      "description": "<p>Hand-engraved bottles with names, florals, or personalised illustrations — turning everyday objects into art that speaks about you.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_2698.jpg",
+          "width": 4024,
+          "height": 4024,
+          "alt": "Metallic waterbottles"
+        },
+        {
+          "src": "assets/images/products/IMG_4940.jpg",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Metallic waterbottles"
+        },
+        {
+          "src": "assets/images/products/472503261_18047681729328292_1855136481241472685_n.jpg",
+          "width": 1808,
+          "height": 1808,
+          "alt": "Metallic waterbottles"
+        },
+        {
+          "src": "assets/images/products/WhatsApp_Image_2026-02-07_at_12.39.00_PM.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Metallic waterbottles"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_2698.jpg",
+          "width": 4024,
+          "height": 4024,
+          "alt": "Metallic waterbottles"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_4940.jpg",
+          "width": 4284,
+          "height": 4284,
+          "alt": "Metallic waterbottles"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/472503261_18047681729328292_1855136481241472685_n.jpg",
+          "width": 1808,
+          "height": 1808,
+          "alt": "Metallic waterbottles"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsApp_Image_2026-02-07_at_12.39.00_PM.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Metallic waterbottles"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T10:17:15Z",
+      "updatedAt": "2026-02-08T10:55:54Z"
+    },
+    {
+      "handle": "floral-glass-frames",
+      "title": "Floral glass frames",
+      "description": "<p>Dried flowers, hand-lettered words in a frame that hangs like poetry on your wall.</p>",
+      "collections": [
+        "floral-art-1"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/467869813_18042657326328292_713970879846543091_n.jpg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Floral glass frames"
+        },
+        {
+          "src": "assets/images/products/499995027_1340832017019995_347438928554636679_n.jpg",
+          "width": 1836,
+          "height": 1836,
+          "alt": "Floral glass frames"
+        },
+        {
+          "src": "assets/images/products/500612713_1215492450121440_8138731943386461281_n.jpg",
+          "width": 2180,
+          "height": 2180,
+          "alt": "Floral glass frames"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/467869813_18042657326328292_713970879846543091_n.jpg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Floral glass frames"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/499995027_1340832017019995_347438928554636679_n.jpg",
+          "width": 1836,
+          "height": 1836,
+          "alt": "Floral glass frames"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/500612713_1215492450121440_8138731943386461281_n.jpg",
+          "width": 2180,
+          "height": 2180,
+          "alt": "Floral glass frames"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "floralArt"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T10:29:22Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    },
+    {
+      "handle": "wood-engraving",
+      "title": "Wood Engraving",
+      "description": "<p>Bring out the beauty of wood with engraved details. From functional pieces to decorative accents, each item can become a thoughtful &amp; aesthetic gift.</p>",
+      "collections": [
+        "engraved-gifts"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/trinkettray.png",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Wood Engraving"
+        },
+        {
+          "src": "assets/images/products/474709235_18049233704328292_8841082028752998705_n.jpg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Wood Engraving"
+        },
+        {
+          "src": "assets/images/products/WhatsApp_Image_2026-02-07_at_12.39.01_PM_1.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Wood Engraving"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/trinkettray.png",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Wood Engraving"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/474709235_18049233704328292_8841082028752998705_n.jpg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Wood Engraving"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsApp_Image_2026-02-07_at_12.39.01_PM_1.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Wood Engraving"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "engravedGifts"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.decoration-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115069517962\"]"
+        },
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115069321354\",\"gid://shopify/Metaobject/115066929290\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-10-25T11:06:30Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "postcards",
+      "title": "Postcards",
+      "description": "<p>Elegant postcard-style notes, written in timeless calligraphy. A simple yet meaningful way to express gratitude, celebrate moments, or send love across distances.</p>",
+      "collections": [
+        "handwritten-letters",
+        "trendy-collections"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_3674.jpg",
+          "width": 2868,
+          "height": 2868,
+          "alt": "Postcards"
+        },
+        {
+          "src": "assets/images/products/IMG_1241.jpg",
+          "width": 1834,
+          "height": 1834,
+          "alt": "Postcards"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_3674.jpg",
+          "width": 2868,
+          "height": 2868,
+          "alt": "Postcards"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_1241.jpg",
+          "width": 1834,
+          "height": 1834,
+          "alt": "Postcards"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "handwrittenLetter"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "metafields": {
+        "shopify.color-pattern": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115066929290\",\"gid://shopify/Metaobject/121783976074\"]"
+        },
+        "shopify.decoration-material": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074564234\",\"gid://shopify/Metaobject/115074629770\",\"gid://shopify/Metaobject/121783943306\"]"
+        },
+        "shopify.mounting-hardware": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074662538\"]"
+        },
+        "shopify.theme": {
+          "type": "list.metaobject_reference",
+          "value": "[\"gid://shopify/Metaobject/115074597002\",\"gid://shopify/Metaobject/115074695306\",\"gid://shopify/Metaobject/121784008842\"]"
+        }
+      },
+      "status": "ACTIVE",
+      "publishedAt": "2025-12-02T17:30:31Z",
+      "updatedAt": "2026-02-08T10:55:28Z"
+    },
+    {
+      "handle": "brush-pen-calligraphy-workshops-1",
+      "title": "Brush Pen Calligraphy Workshops",
+      "description": "<div id=\"shopify-section-template--19461238521994__image_content_DcUrzP\" class=\"shopify-section index-section\">\n<div class=\"customstyletemplate--19461238521994__image_content_DcUrzP position-relative\">\n<div class=\"full\">\n<div class=\"section-block\">\n<div class=\"row no-gutters\">\n<div class=\"flex__item flex flex--center-vertical col-md-6\">\n<div class=\"img_text_block h-100 flex w-100 flex--center-vertical p-3 p-lg-5 aos-init aos-animate\" data-aos=\"fade\" data-aos-delay=\"200\">\n<div class=\"flex__item image-content__text text-left\">\n<div class=\"row justify-content-center\">\n<div class=\"col-lg-9 col-12\">\n<p>Experience the joy of creative learning through our interactive calligraphy workshops. Perfect for beginners and enthusiasts alike. These online sessions teach elegant lettering techniques, modern styles, and personalized projects, helping you learn the craft of calligraphy.</p>\n<div class=\"mt-5\"><br></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>",
+      "collections": [],
+      "images": [
+        {
+          "src": "assets/images/products/IMG_5731.jpg",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Brush Pen Calligraphy Workshops"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/IMG_5731.jpg",
+          "width": 3024,
+          "height": 3024,
+          "alt": "Brush Pen Calligraphy Workshops"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": true,
+      "vendor": "My Store",
+      "tags": [
+        "workshop"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-12-02T18:09:19Z",
+      "updatedAt": "2026-02-08T10:55:25Z"
+    },
+    {
+      "handle": "wedding-invitation-card",
+      "title": "Envelope Invites",
+      "description": "<p>Elegant <strong data-start=\"70\" data-end=\"105\">calligraphy wedding invitations</strong> crafted on premium textured cardstock, featuring hand-lettered typography and a refined minimalist design. Perfect for modern, luxury, or destination weddings, these <strong data-start=\"272\" data-end=\"302\">custom calligraphy invites</strong> offer a timeless, sophisticated touch to your wedding stationery.</p>",
+      "collections": [
+        "wedding-invites"
+      ],
+      "images": [
+        {
+          "src": "assets/images/products/WhatsAppImage2025-12-05at23.01.38_0a1f3402.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Envelope Invites"
+        },
+        {
+          "src": "assets/images/products/WhatsAppImage2025-12-05at23.01.37_bb309468.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Envelope Invites"
+        },
+        {
+          "src": "assets/images/products/WhatsAppImage2025-12-05at23.01.38_6ef77668.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Envelope Invites"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsAppImage2025-12-05at23.01.38_0a1f3402.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Envelope Invites"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsAppImage2025-12-05at23.01.37_bb309468.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Envelope Invites"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/products/WhatsAppImage2025-12-05at23.01.38_6ef77668.jpg",
+          "width": 1280,
+          "height": 1280,
+          "alt": "Envelope Invites"
+        }
+      ],
+      "whatsappMessage": null,
+      "hidden": false,
+      "vendor": "My Store",
+      "tags": [
+        "weddingInvites"
+      ],
+      "variants": [
+        {
+          "title": "Default Title",
+          "available": true,
+          "options": {
+            "Title": "Default Title"
+          }
+        }
+      ],
+      "status": "ACTIVE",
+      "publishedAt": "2025-12-05T21:09:20Z",
+      "updatedAt": "2026-02-08T10:55:26Z"
+    }
+  ]
+}

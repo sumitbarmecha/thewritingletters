@@ -1,0 +1,10 @@
+# Shopify credentials - never commit
+scripts/.env
+.env
+
+# raw exporter dumps and backups
+export/
+data/backup/
+
+# scratch
+_ref/

@@ -1,0 +1,96 @@
+{
+  "name": "The Writing Letters",
+  "siteUrl": "https://thewritingletters.in",
+  "founder": "Sakshi Barmecha Kothari",
+  "tagline": "Where words become art and emotion finds form.",
+  "logo": "assets/images/home/website_logo.png",
+  "phone": "+91880-5945-343",
+  "phoneDisplay": "+091 880 5945 343",
+  "email": "thewritingletters@gmail.com",
+  "whatsappNumber": "918805945343",
+  "instagram": { "handle": "@thewritingletters", "url": "https://www.instagram.com/thewritingletters/" },
+  "social": [
+    { "name": "Fb", "title": "The Writing Letters on Facebook", "url": "https://www.facebook.com/p/thewritingletters-100064176247048/", "icon": "facebook" },
+    { "name": "Pin", "title": "The Writing Letters on Pinterest", "url": "https://in.pinterest.com/thewritingletters/", "icon": "pinterest" },
+    { "name": "Ins", "title": "The Writing Letters on Instagram", "url": "https://www.instagram.com/thewritingletters/", "icon": "instagram" }
+  ],
+  "whatsapp": {
+    "product": "Hi, I am looking for this product - {title}. Could you share more details about this?",
+    "collection": "Hi, I am interested in {title} from The Writing Letters. Could you share more details?",
+    "general": "Hello, I would like to know more about The Writing Letters services!",
+    "floating": "Hello"
+  },
+  "copyright": "© 2025 - TheWritingLetters. All rights reserved.",
+  "services": [
+    { "title": "Secure Packaging", "text": "Protection in every layer", "icon": "package" },
+    { "title": "Made to Order", "text": "Created only after you place the request", "icon": "pen" },
+    { "title": "Doorstep Delivery Pan-India", "text": "Estimated 5-7 business days", "icon": "truck" },
+    { "title": "Why Choose Us", "text": "Trusted by Thousands", "icon": "award" }
+  ],
+  "testimonialsHome": {
+    "title": "Our Testimonials",
+    "subtitle": "Hear from clients who turned their stories into art through our calligraphy and design creations.",
+    "summary": { "heading": "Words That Stay With Us", "text": "4.98 average<br>213 reviews" },
+    "items": [
+      { "name": "Yash Kothari", "text": "\"The letter was for my dad on his 45th birthday, and it was absolutely beautifully written by Sakshi, she beautifully engraved “बाबा”. I still cannot forget the reaction on his face, and I don’t think I ever will be able to. That was first time I saw his eyes well up\"" },
+      { "name": "CA Kimaya Gundecha", "text": "\"A wedding day letter to my husband created a pause amidst the wedding chaos, a heartfelt moment for us to share our emotions. It was truly a beautiful and meaningful gesture.''" },
+      { "name": "Lehar", "text": "\"The letter I received on my birthday made me feel truly incredible. It was the most thoughtful gift I could have ever received, something I will cherish and preserve for a lifetime\"" },
+      { "name": "Pragati Jain", "text": "''The wedding day letter added a meaningful touch to our celebrations. Everyone, including our guests, admired it, and it’s now a treasured part of our wedding album''" }
+    ]
+  },
+  "testimonialsProduct": {
+    "title": "Our Testimonials",
+    "subtitle": "Hear from clients who turned their stories into art through our calligraphy and design creations.",
+    "items": [
+      { "label": "Comment", "name": "Samruddhi Katariya", "role": "", "text": "\"Thank you so much Sakshi Di💕The way you presented your style is so adorable !!Eagerly waiting to learn from you..Thank you so much for the sweetest gesture..Everything is so perfect and positive..These little things are so cute yet so meaningful..Can’t express my happiness after seeing this..so sweet of you ❤ \"", "image": { "src": "assets/images/home/WhatsApp_Image_2025-10-25_at_18.03.25_f24fa020.jpg", "width": 688, "height": 1280 }, "product": null },
+      { "label": "Precious", "name": "Yash Kothari", "role": "Businessman", "text": "\"The letter was for my dad on his 45th birthday, and it was absolutely beautifully written by Sakshi, she beautifully engraved “बाबा”. I still cannot forget the reaction on his face, and I don’t think I ever will be able to. That was first time I saw his eyes well up\"", "image": { "src": "assets/images/home/WhatsApp_Image_2025-10-25_at_17.25.03_bb75a306.jpg", "width": 720, "height": 720 }, "product": "letter-in-envelope" },
+      { "label": "Lovely gesture", "name": "CA Kimaya Gundecha", "role": "", "text": "\"A wedding day letter to my husband created a pause amidst the wedding chaos, a heartfelt moment for us to share our emotions. It was truly a beautiful and meaningful gesture.''", "image": { "src": "assets/images/home/WhatsApp_Image_2025-10-25_at_17.25.02_344175c1.jpg", "width": 1280, "height": 1280 }, "product": null },
+      { "label": "Awesome", "name": "Lehar", "role": "", "text": "\"The letter I received on my birthday made me feel truly incredible. It was the most thoughtful gift I could have ever received, something I will cherish and preserve for a lifetime\"", "image": { "src": "assets/images/home/WhatsApp_Image_2025-10-25_at_17.26.38_7da3422c.jpg", "width": 960, "height": 960 }, "product": "scroll-box-letter" },
+      { "label": "A cherished keepsake", "name": "Pragati Jain", "role": "Lead Cabin Attendant", "text": "''The wedding day letter added a meaningful touch to our celebrations. Everyone, including our guests, admired it, and it’s now a treasured part of our wedding album''", "image": { "src": "assets/images/home/WhatsApp_Image_2025-10-25_at_17.27.18_851cdb2a.jpg", "width": 1125, "height": 748 }, "product": "engraved-scroll-box-invitation" }
+    ]
+  },
+  "faq": {
+    "subtop": "FAQs",
+    "title": "Know Before You Order",
+    "subtitle": "Find answers about customization, shipping, and care — all in one place.",
+    "items": [
+      { "q": "Can I personalize my order?", "a": "Yes, every product can be customized with your preferred name, date, or message in your chosen calligraphy style." },
+      { "q": "How should I care for engraved items?", "a": "Clean gently with a soft cloth and avoid harsh chemicals to preserve the engraving’s clarity and shine." },
+      { "q": "Do you deliver across India?", "a": "Yes, we deliver to <strong>all locations across India</strong> with reliable and secure packaging to ensure your order arrives safely." }
+    ]
+  },
+  "productPage": {
+    "creatorNote": { "title": "Creator’s Note", "text": "All items are handmade and may have slight variations, which are part of the artistic process" },
+    "salepoints": [
+      "Handcrafted with Personal Care",
+      "Loved by Customers Nationwide",
+      "Doorstep & reliable Delivery",
+      "Thousands of happy customers and counting"
+    ],
+    "shipping": { "title": "Shipping information", "text": "As every order is personalized with care, shipping takes 5-7 working days." },
+    "whatsappLabel": "Message on WhatsApp"
+  },
+  "home": {
+    "trendyCollection": "trendy-collections",
+    "gifts": {
+      "title": "The Perfect Gift Awaits",
+      "subtitle": "A gift becomes special when it carries a part of you. At The Writing Letters, we help you transform everyday words into meaningful and memorable experiences.",
+      "collections": ["engraved-gifts", "signage-nameplates", "handwritten-letters", "wedding-invites", "floral-art-1"],
+      "imageOverrides": { "signage-nameplates": "assets/images/home/IMG_6926.jpg" }
+    },
+    "trendy": {
+      "title": "Trendy Collection",
+      "subtitle": "Discover pieces that capture stories, emotions, and moments — thoughtfully made to reflect your personal style."
+    },
+    "engraving": {
+      "title": "The Art of Engraving",
+      "subtitle": "Each engraving is hand-finished to create lasting impressions on glass, metal, and more.",
+      "items": [
+        { "title": "Luxury, personalized fragrance", "poster": "assets/images/home/496426545_1333149117791936_5246666509601057556_n.jpg", "video": "assets/videos/567baa9794de401c83b1514858d975c2.mp4", "message": "Hi, please share details about Luxury Personalized Fragrance creations from The Writing Letters." },
+        { "title": "Personalized Glassware Treasures", "poster": "assets/images/home/496426545_1333149117791936_5246666509601057556_n.jpg", "video": "assets/videos/16a134fec45341cd852ad1707db15d0c.mp4", "message": "Hi, please share details about Personalized Glassware Treasures from The Writing Letters." },
+        { "title": "Refined Mirror Art", "poster": "assets/images/home/496426545_1333149117791936_5246666509601057556_n.jpg", "video": "assets/videos/af88140d1b414d38984b73dca5e6c10e.mp4", "message": "Hi, I'm interested in Refined Mirror Art from The Writing Letters., please share more details." },
+        { "title": "Glass Box Engraving", "poster": "assets/images/home/527351001_18068203148328292_1510298496829935610_n.jpg", "video": "assets/videos/506c2b4ae59a41bf823169591aa3070e.mp4", "message": "Hello, please share information about Glass Box Engraving from The Writing Letters." }
+      ]
+    }
+  }
+}

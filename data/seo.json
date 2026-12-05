@@ -1,0 +1,246 @@
+{
+  "_readme": "SEO + copywriting layer. Edited by hand, never touched by scripts/export-shopify.js. 'description' for collections is 70-80 words (shown in the collection banner). Product 'description' is an array of paragraphs (shown in the Description accordion). 'title' is the <title> (aim <= 60 chars) and 'metaDescription' is the meta description (aim <= 155 chars).",
+  "home": {
+    "title": "The Writing Letters | Calligraphy & Engraved Gifts",
+    "metaDescription": "Hand-engraved gifts, handwritten letters, calligraphy wedding invites and nameplates by Sakshi Barmecha Kothari. Personalised, made to order, delivered across India."
+  },
+  "collections": {
+    "engraved-gifts": {
+      "title": "Hand-Engraved Personalised Gifts",
+      "metaDescription": "Shop hand-engraved personalised gifts: glassware, mugs, champagne flutes, perfume bottles and jewellery boxes engraved with your names. Delivered across India.",
+      "description": "Discover hand-engraved gifts that carry your story. Our personalised glassware, mugs, champagne flutes, perfume bottles, jewellery boxes and water bottles are engraved by hand with names, dates or messages in elegant calligraphy. Each piece is made to order, so it feels truly one of a kind. Perfect for weddings, anniversaries, birthdays and corporate gifting, every engraved gift arrives securely packed and is delivered across India. Message us on WhatsApp to customise yours today."
+    },
+    "handwritten-letters": {
+      "title": "Handwritten Calligraphy Letters",
+      "metaDescription": "Order handwritten calligraphy letters, postcards and scroll box letters for love, gratitude and milestones. Made to order and delivered across India.",
+      "description": "Say it the way it deserves to be said, in handwriting. Our handwritten letters, calligraphed postcards and scroll box letters turn your words into a keepsake someone will treasure for years. Share your message and we pen it in refined calligraphy, sealed in an envelope or presented in a glass scroll box. Ideal for anniversaries, birthdays, wedding-day notes and heartfelt apologies. Every letter is made to order and delivered across India. Message us on WhatsApp to begin."
+    },
+    "signage-nameplates": {
+      "title": "Custom Calligraphy Nameplates",
+      "metaDescription": "Custom calligraphy nameplates in wood, glass and acrylic for homes, studios and offices. Handmade to order with your name and delivered across India.",
+      "description": "Give your home, studio or office an entrance worth remembering. Our calligraphy nameplates are made to order in wood, glass and acrylic, combining refined lettering with lasting craftsmanship. Choose your name, family name or business name, and we design it in a style that suits your space. Thoughtful as a housewarming gift or a polished finishing touch for a workspace. Every nameplate is handmade, securely packed and delivered across India. Message us on WhatsApp to personalise yours."
+    },
+    "wedding-invites": {
+      "title": "Calligraphy Wedding Invitations",
+      "metaDescription": "Calligraphy wedding invitations: engraved glass scroll boxes, glass frame, wooden box and envelope invites, handwritten in English or Devanagari.",
+      "description": "Begin your wedding story with an invitation that feels as personal as the day itself. Our calligraphy wedding invites include engraved glass scroll boxes, glass frame invites, wooden box invitations and elegant envelope invites, handwritten in English or Devanagari. Each design is customised to your names, colours and celebration style. Created to be kept long after the ceremony, these invitations make a lasting first impression on your guests. Message us on WhatsApp to plan yours."
+    },
+    "floral-art-1": {
+      "title": "Floral Art Frames with Calligraphy",
+      "metaDescription": "Handmade floral art frames and floral glass frames that pair hand-lettered words with dried and painted florals. Personalised and delivered across India.",
+      "description": "Where calligraphy meets flowers. Our floral art frames and floral glass frames combine hand-lettered words with delicate dried and painted florals, creating wall art that reads like poetry. Share your favourite words, names or a special date, along with the flowers you love, and we compose a frame-worthy piece around them. A heartfelt gift for weddings, anniversaries and new homes. Each frame is handmade to order and delivered across India. Message us on WhatsApp to begin."
+    },
+    "gold-foiling-items": {
+      "title": "Personalised Gold Foiled Diaries",
+      "metaDescription": "Personalised gold foiled diaries and bag tags with your calligraphed name or line art. Made to order and delivered across India.",
+      "description": "Add a touch of gold to everyday essentials. Our gold foiling collection features foiled diaries and bag tags, personalised with a calligraphed name or fine line art that catches the light beautifully. Each piece is made to order, so your initials, name or illustration take centre stage. They make thoughtful gifts for students, professionals, travellers and anyone who loves stationery with character. Delivered securely across India. Message us on WhatsApp to customise yours."
+    },
+    "trendy-collections": {
+      "title": "Trending Personalised Gifts",
+      "metaDescription": "Our best-loved personalised gifts: engraved glassware, coffee mugs, handwritten letters, glass frame invites, foiled diaries and calligraphy postcards.",
+      "description": "Explore the creations our customers love most. This curated edit brings together our best-loved personalised pieces, from engraved glassware and coffee mugs to handwritten letters, glass frame invites, foiled diaries and calligraphy postcards. Every item is handmade to order and can be customised with your names, dates or message in refined calligraphy. Ideal when you want a gift that feels thoughtful and unmistakably personal. Delivered across India. Message us on WhatsApp to choose your favourite."
+    }
+  },
+  "products": {
+    "personalized-coffee-mug": {
+      "title": "Personalised Engraved Coffee Mug",
+      "metaDescription": "Hand-engraved premium coffee mug personalised with your name, initials or monogram in elegant calligraphy. Made to order and delivered across India.",
+      "description": [
+        "Make every morning feel personal with a coffee mug engraved entirely by hand. Choose your name, initials or a dual monogram and we render it in refined calligraphy, finished with delicate flourishes if you like. Because each engraving is drawn freehand, no two mugs are exactly alike, which is what turns it into a keepsake rather than just a mug.",
+        "It is a thoughtful gift for birthdays, anniversaries, housewarmings, couples and colleagues who deserve something better than a standard present. Your mug is made to order and ships in 5-7 working days, securely packed and delivered across India. Clean it gently and avoid harsh chemicals so the engraving stays crisp. Message us on WhatsApp with your names and preferred style to get started."
+      ]
+    },
+    "signature-wine-glass": {
+      "title": "Personalised Engraved Wine Glass",
+      "metaDescription": "Hand-engraved signature wine glass personalised with a name, date or message. A timeless keepsake for wine lovers, delivered across India.",
+      "description": [
+        "A wine glass that remembers the occasion. Our signature wine glass is etched by hand with a name, date or short message, turning everyday glassware into something worth keeping. The fine engraving catches the light as the glass is raised, adding quiet elegance to dinner tables, bar carts and celebrations.",
+        "Perfect for wine lovers, anniversaries, engagements, housewarmings and festive gifting. Ask us about matching pairs or sets if you want to gift more than one. Every glass is made to order, so you decide the wording and the calligraphy style. Orders ship in 5-7 working days with secure packaging and delivery across India. Clean gently with a soft cloth. Message us on WhatsApp to personalise yours."
+      ]
+    },
+    "custom-whisky-glass": {
+      "title": "Custom Engraved Whisky Glass",
+      "metaDescription": "Custom whisky glass hand-engraved with a name, monogram or message. A refined personalised gift for connoisseurs, delivered across India.",
+      "description": [
+        "Raise a toast with sophistication. This whisky glass is engraved by hand with a name, monogram, date or message of your choice, giving every pour a personal signature. Designed for collectors, connoisseurs and anyone who appreciates the finer details, it brings quiet character to a home bar.",
+        "It makes a memorable gift for birthdays, fathers, groomsmen, retirements and milestone celebrations. Each glass is made to order in the calligraphy style you prefer, then securely packed and delivered across India, with shipping in 5-7 working days. Clean it gently and avoid harsh chemicals to keep the engraving crisp. Message us on WhatsApp to share your wording and begin."
+      ]
+    },
+    "engraved-shot-glass": {
+      "title": "Personalised Engraved Shot Glass",
+      "metaDescription": "Personalised shot glass engraved by hand with a name, initials or date. A fun keepsake for parties, weddings and milestones. Delivered across India.",
+      "description": [
+        "Small in size, big on memories. Our personalised shot glass is engraved by hand with a name, initials or a date, so every celebration comes with a keepsake attached. It is compact, playful and made with the same calligraphy care as our larger pieces.",
+        "Ideal for parties, bachelor and bachelorette gifts, wedding favours, birthdays and milestone surprises. Order one for yourself or ask us about a matching set for the whole group. Each glass is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp with your names and style preference."
+      ]
+    },
+    "perfume-bottle-engraving": {
+      "title": "Perfume Bottle Engraving, Personalised",
+      "metaDescription": "Transform a luxury fragrance into a personal treasure with hand-engraved perfume bottle personalisation: a name, date or message. Delivered across India.",
+      "description": [
+        "Transform luxury fragrances into personal treasures. Add a name, date or message to your perfume bottle and we engrave it by hand in refined calligraphy, so every scent becomes uniquely yours. The finished bottle feels like a bespoke gift rather than a product off a shelf.",
+        "It is a graceful present for birthdays, anniversaries, bridal gifting and anyone who loves fragrance. Each piece is made to order, so the lettering is designed around your words. Orders ship in 5-7 working days with secure packaging and delivery across India. Message us on WhatsApp to share your idea and confirm the details."
+      ]
+    },
+    "engraved-jewelry-trinket-box": {
+      "title": "Engraved Glass Jewellery Box",
+      "metaDescription": "Hand-engraved glass jewellery box customised with calligraphy or art illustrations to match your style. Made to order and delivered across India.",
+      "description": [
+        "A little box that holds not just jewellery, but emotions, memories and your personal touch. This hand-engraved glass jewellery box can be customised in calligraphy or art illustrations, designed to match your style and vibe. Names, initials, florals or a short line of text all sit beautifully on the glass.",
+        "Gift it for weddings, bridesmaids, anniversaries, birthdays and festive occasions, or keep it on your own vanity as a quiet statement piece. Every box is made to order and ships in 5-7 working days, securely packed and delivered across India. Message us on WhatsApp with your design ideas and we will shape them into something personal."
+      ]
+    },
+    "golden-glare-champagne-flute": {
+      "title": "Engraved Champagne Flutes",
+      "metaDescription": "Hand-engraved champagne flutes with your names, initials or a special date. A cherished toast set for weddings and anniversaries, delivered across India.",
+      "description": [
+        "Celebrate love, milestones and memories with hand-engraved champagne flutes. Your names, initials or a special date are delicately engraved by hand, making each flute uniquely yours for the moments you cherish most. Fine calligraphy adds a festive sparkle to every toast.",
+        "They are perfect as a wedding toast set, an engagement gift, an anniversary present or a New Year celebration. Order a pair with both names, or ask us about a larger set. Each flute is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp to begin."
+      ]
+    },
+    "personalized-beer-mug": {
+      "title": "Personalised Engraved Beer Mug",
+      "metaDescription": "Personalised beer mug engraved by hand with a name, nickname or monogram. A memorable gift for beer lovers, delivered across India.",
+      "description": [
+        "Raise your spirits with an engraved beer mug that brings personality to every sip. We engrave a name, nickname, monogram or short message by hand in the calligraphy style you choose, turning a simple mug into a gift that gets used and remembered.",
+        "A must-have for beer lovers, groomsmen, birthdays, fathers and celebration seekers. Each mug is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Clean gently and avoid harsh chemicals to keep the engraving looking sharp. Message us on WhatsApp to share your wording."
+      ]
+    },
+    "engraved-tea-cup": {
+      "title": "Personalised Engraved Tea Cup",
+      "metaDescription": "Hand-engraved tea cup made just for you with a name, initials or a line of calligraphy. A warm, personal gift delivered across India.",
+      "description": [
+        "Every sip feels warmer when you know your cup is engraved by hand. This engraved tea cup is made just for you, with a name, initials or a short line of calligraphy that is as unique as you are. Slow afternoons and quiet mornings simply feel more special.",
+        "It makes a gracious gift for tea lovers, mothers, friends, hosts and festive hampers. Each cup is made to order, so please allow 5-7 working days before it ships. Delivery is available across India with secure packaging. Message us on WhatsApp to personalise yours."
+      ]
+    },
+    "wooden-nameplate": {
+      "title": "Handcrafted Wooden Nameplate",
+      "metaDescription": "Handcrafted wooden nameplate lettered in calligraphy with your name or business name. A warm welcome for homes and offices, delivered across India.",
+      "description": [
+        "Add rustic charm to your home or workspace with a handcrafted wooden nameplate. Your name, family name or business name is lettered in calligraphy, bringing a warm, personal welcome to an entrance, desk or studio door.",
+        "Thoughtful as a housewarming gift or a finishing touch for a new office, it is made to order and finished with care. Because each piece is handmade, slight variations are part of its character. Orders ship in 5-7 working days with secure packaging and delivery across India. Message us on WhatsApp to share your name and preferred style."
+      ]
+    },
+    "glass-frame-invite": {
+      "title": "Glass Frame Wedding Invitation",
+      "metaDescription": "Artistic glass frame wedding invitations with refined calligraphy, made to order for couples who value design and sentiment. Delivered across India.",
+      "description": [
+        "An artistic wedding invite for your special guests. Our glass frame invitations present your names, date and details in refined calligraphy, created with precision for couples who value design and sentiment. More than a card, it is a keepsake guests can display long after the celebration.",
+        "Each invite is made to order and customised to your wedding theme, language and wording. It suits destination weddings, intimate ceremonies and luxury celebrations where the first impression matters. Message us on WhatsApp with your wedding date and guest count so we can confirm design options and timelines. We deliver across India with secure packaging."
+      ]
+    },
+    "letter-in-envelope": {
+      "title": "Handwritten Letter in Envelope",
+      "metaDescription": "A hand-penned calligraphy letter sealed beautifully in an envelope. A heartfelt gift for love, gratitude and milestones, delivered across India.",
+      "description": [
+        "Timeless expression in its purest form. We hand-pen your words in elegant calligraphy and seal the letter beautifully in an envelope, so your message arrives as something to be held, not just read. Love letters, apologies, gratitude notes and birthday wishes all feel more meaningful this way.",
+        "Share what you want to say and we will write it in the style that suits the moment. It is a heartfelt gift for partners, parents, friends and wedding-day surprises. Each letter is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp to begin your letter."
+      ]
+    },
+    "scroll-box-letter": {
+      "title": "Calligraphy Scroll Box Letter",
+      "metaDescription": "A calligraphed keepsake letter presented in a golden glass scroll box. A ceremonial gift for weddings and anniversaries, delivered across India.",
+      "description": [
+        "A keepsake beautifully calligraphed and royally enclosed in a golden glass scroll box. Your message is hand-lettered on a scroll and presented in a glass box, creating a gift that feels ceremonial, personal and made to be kept.",
+        "It is ideal for wedding-day letters, anniversaries, birthdays and moments when a simple card will not do. Share your words and we handle the calligraphy, with decorative touches where they suit your message. Each scroll box is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp to start."
+      ]
+    },
+    "foiled-bag-tags": {
+      "title": "Personalised Gold Foiled Bag Tags",
+      "metaDescription": "Personalised gold foiled bag tags with your name or initials. A luxurious touch for travel and everyday bags, delivered across India.",
+      "description": [
+        "A little gold and a lot of you. These foiled bag tags carry a name or initials in shimmering gold, adding a luxurious signature to handbags, gym bags, school bags and luggage. They are easy to spot on a busy carousel and just as easy to love.",
+        "They make an effortless present for travellers, bridesmaids, students and corporate gifting. Each tag is made to order, so tell us the name and style you prefer. Orders ship in 5-7 working days with secure packaging and delivery across India. Message us on WhatsApp to personalise yours."
+      ]
+    },
+    "foiled-diary": {
+      "title": "Personalised Gold Foiled Diary",
+      "metaDescription": "Gold-foiled diary personalised with line art or your calligraphed name. A beautiful journal for thoughts worth treasuring, delivered across India.",
+      "description": [
+        "A diary for thoughts worth treasuring. Our gold-foiled diaries are personalised with your choice of line art or a calligraphed name, pressed in gold for a refined finish that feels like stationery with a signature. Plan, journal or sketch with something that looks and feels like yours.",
+        "It is a lovely gift for students, professionals, writers and anyone who keeps a journal. Each diary is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp with your name or artwork idea to begin."
+      ]
+    },
+    "engraved-scroll-box-invitation": {
+      "title": "Engraved Scroll Box Wedding Invite",
+      "metaDescription": "Classic engraved glass scroll box wedding invitations, personalised by hand for a keepsake your guests will treasure. Delivered across India.",
+      "description": [
+        "Classic and elegant, these engraved glass scroll boxes make every wedding invitation a personalised beauty. Your names and details are engraved by hand, creating an invitation that guests will want to keep, display and talk about.",
+        "Designed to suit your celebration style, each box is customised to your wording and design preferences. It works beautifully for weddings, engagements and special ceremonies where the invitation sets the tone. Message us on WhatsApp with your event details, guest count and date so we can confirm design options and timelines. We deliver across India with secure packaging."
+      ]
+    },
+    "acrylic-nameplate": {
+      "title": "Custom Acrylic Nameplate",
+      "metaDescription": "Custom acrylic nameplate lettered with your name or business name for a clean, contemporary look. Made to order and delivered across India.",
+      "description": [
+        "Add a creative charm to your home or workspace with an acrylic nameplate. Your name or business name is lettered in a style that suits your space, giving doors, desks and studios a clean, contemporary identity.",
+        "A neat housewarming gift or a polished touch for a new office or boutique, each nameplate is made to order. Share your preferred wording and design inspiration and we will bring it to life. Orders ship in 5-7 working days with secure packaging and delivery across India. Message us on WhatsApp to personalise yours."
+      ]
+    },
+    "glass-nameplate": {
+      "title": "Custom Calligraphy Glass Nameplate",
+      "metaDescription": "Premium glass nameplate with refined calligraphy for homes, studios and offices that value design. Made to order and delivered across India.",
+      "description": [
+        "A clear statement of identity. Artfully made on premium glass, this nameplate blends the sophistication of calligraphy with strength and polish. It is a refined choice for homes, studios and offices that value design and detail.",
+        "Add your family name, business name or a short line in the calligraphy style you love, and we will compose it to suit the space. It also makes a memorable housewarming or corporate gift. Each nameplate is made to order, shipped in 5-7 working days and delivered across India with secure packaging. Message us on WhatsApp to begin."
+      ]
+    },
+    "wooden-box-wedding-invites": {
+      "title": "Wooden Box Wedding Invitations",
+      "metaDescription": "Wooden box wedding invitations handwritten in English or Devanagari with warmth, intention and a touch of art. Delivered across India.",
+      "description": [
+        "In a world that rushes, these invites pause time. Presented in a wooden box and handwritten in English or Devanagari, they carry warmth, intention and a touch of art, a gesture your guests will truly feel. Each one is personalised with your names, wording and design.",
+        "They suit traditional ceremonies, destination weddings and modern celebrations alike, and become keepsakes long after the day. Message us on WhatsApp with your wedding date, language preference and guest count so we can confirm design options and timelines. We deliver across India with secure packaging."
+      ]
+    },
+    "handpainted-beauty": {
+      "title": "Floral Art Frame with Calligraphy",
+      "metaDescription": "Custom floral art frame that pairs your words in calligraphy with your favourite flowers. A frame-worthy personalised gift, delivered across India.",
+      "description": [
+        "Where calligraphy tells your story and florals add the charm. Share your words and favourite flowers, and we create a frame-worthy piece of art that brings both together. Names, vows, lyrics or a special date are hand-lettered alongside delicate floral detailing.",
+        "It is a heartfelt gift for weddings, anniversaries, new homes and people who deserve something deeply personal. Each frame is made to order, so tell us your colours and theme and we will design around them. Orders ship in 5-7 working days with secure packaging and delivery across India. Message us on WhatsApp to begin."
+      ]
+    },
+    "metallic-waterbottles": {
+      "title": "Personalised Engraved Water Bottle",
+      "metaDescription": "Hand-engraved metallic water bottles with names, florals or personalised illustrations. A practical, memorable gift delivered across India.",
+      "description": [
+        "Everyday objects become art when they are engraved by hand. Our metallic water bottles can be engraved with names, florals or personalised illustrations, so the bottle you carry says something about you. Calligraphy and fine line detailing give each one a polished, personal finish.",
+        "A practical, memorable gift for birthdays, corporate gifting, fitness lovers, students and travellers. Each bottle is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp with your name or design idea to begin."
+      ]
+    },
+    "floral-glass-frames": {
+      "title": "Dried Floral Calligraphy Glass Frame",
+      "metaDescription": "Floral glass frames pairing dried flowers with hand-lettered words, framed like poetry for your wall. Personalised and delivered across India.",
+      "description": [
+        "Dried flowers and hand-lettered words, framed like poetry for your wall. Our floral glass frames pair dried florals with calligraphy in a clear glass frame, creating a delicate keepsake that suits bedrooms, studios and entryways.",
+        "Choose a name, quote, vow or special date and we will compose it around the flowers. A thoughtful gift for weddings, anniversaries, birthdays and housewarmings, each frame is made to order and slightly different, which is part of its handmade charm. Orders ship in 5-7 working days with secure packaging across India. Message us on WhatsApp to personalise yours."
+      ]
+    },
+    "wood-engraving": {
+      "title": "Personalised Wood Engraving",
+      "metaDescription": "Personalised wood engraving with names, dates or calligraphed messages on functional and decorative pieces. Made to order, delivered across India.",
+      "description": [
+        "Bring out the beauty of wood with engraved details. From functional pieces to decorative accents, each wooden item can become a thoughtful and aesthetic gift, personalised with a name, date or calligraphed message.",
+        "Wood engraving works well for housewarming gifts, corporate gifting, weddings and festive hampers, with a warm, natural look that suits any room. Tell us the piece you have in mind and the wording you want. Each item is made to order, ships in 5-7 working days and is delivered across India with secure packaging. Message us on WhatsApp to get started."
+      ]
+    },
+    "postcards": {
+      "title": "Handwritten Calligraphy Postcards",
+      "metaDescription": "Elegant postcard-style notes hand-lettered in timeless calligraphy to express gratitude, celebrate moments or send love. Delivered across India.",
+      "description": [
+        "Elegant postcard-style notes written in timeless calligraphy. A simple yet meaningful way to express gratitude, celebrate moments or send love across distances, each postcard is hand-lettered with your message so it feels personal from the moment it arrives.",
+        "Send one to a friend far away, tuck a few into a gift box, or use them as thank-you notes for weddings and events. Tell us your words and the style you prefer. Postcards are made to order, ship in 5-7 working days and are delivered across India with secure packaging. Message us on WhatsApp to begin."
+      ]
+    },
+    "wedding-invitation-card": {
+      "title": "Calligraphy Wedding Invitation Cards",
+      "metaDescription": "Calligraphy wedding invitations on premium textured cardstock with hand-lettered typography and a minimalist design. Delivered across India.",
+      "description": [
+        "Elegant calligraphy wedding invitations crafted on premium textured cardstock, featuring hand-lettered typography and a refined minimalist design. Perfect for modern, luxury or destination weddings, these custom calligraphy invites bring a timeless, sophisticated touch to your wedding stationery.",
+        "Each set is personalised with your names, date, venue and wording, and presented with an envelope that completes the look. Message us on WhatsApp with your wedding details, preferred language and guest count so we can confirm design options and timelines. We deliver across India with secure packaging."
+      ]
+    }
+  }
+}

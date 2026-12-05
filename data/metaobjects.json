@@ -1,0 +1,2147 @@
+{
+  "definitions": [
+    {
+      "type": "shopify--drinkware-material",
+      "name": "Drinkware material",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base drinkware material",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--color-pattern",
+      "name": "Color",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "color",
+          "name": "Color",
+          "type": {
+            "name": "color"
+          }
+        },
+        {
+          "key": "image",
+          "name": "Image",
+          "type": {
+            "name": "file_reference"
+          }
+        },
+        {
+          "key": "color_taxonomy_reference",
+          "name": "Base color",
+          "type": {
+            "name": "list.product_taxonomy_value_reference"
+          }
+        },
+        {
+          "key": "pattern_taxonomy_reference",
+          "name": "Base pattern",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--drinkware-shape",
+      "name": "Drinkware shape",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base drinkware shape",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--style",
+      "name": "Style",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base style",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--decoration-material",
+      "name": "Decoration material",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base decoration material",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--card-format",
+      "name": "Card format",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base card format",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--invitation-personalization-design",
+      "name": "Invitation personalization design",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base invitation personalization design",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--celebration-type",
+      "name": "Celebration type",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base celebration type",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--item-style",
+      "name": "Item style",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base item style",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--personalization-design",
+      "name": "Personalization design",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base personalization design",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--theme",
+      "name": "Theme",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base theme",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--mounting-hardware",
+      "name": "Mounting hardware",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base mounting hardware",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--frame-style",
+      "name": "Frame style",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base frame style",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--artwork-frame-material",
+      "name": "Artwork frame material",
+      "fieldDefinitions": [
+        {
+          "key": "label",
+          "name": "Label",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "taxonomy_reference",
+          "name": "Base artwork frame material",
+          "type": {
+            "name": "product_taxonomy_value_reference"
+          }
+        }
+      ]
+    },
+    {
+      "type": "shopify--knowledge-base-fact",
+      "name": "Knowledge Base Facts",
+      "fieldDefinitions": [
+        {
+          "key": "external_id",
+          "name": "External ID",
+          "type": {
+            "name": "id"
+          }
+        },
+        {
+          "key": "published",
+          "name": "Published",
+          "type": {
+            "name": "boolean"
+          }
+        },
+        {
+          "key": "category",
+          "name": "Category",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "source",
+          "name": "Source",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "title",
+          "name": "Title",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "value_string",
+          "name": "Value String",
+          "type": {
+            "name": "multi_line_text_field"
+          }
+        },
+        {
+          "key": "value_string_list",
+          "name": "Value String List",
+          "type": {
+            "name": "list.single_line_text_field"
+          }
+        },
+        {
+          "key": "value_boolean",
+          "name": "Value Boolean",
+          "type": {
+            "name": "boolean"
+          }
+        },
+        {
+          "key": "value_number",
+          "name": "Value Number",
+          "type": {
+            "name": "number_decimal"
+          }
+        },
+        {
+          "key": "value_reference",
+          "name": "Value Reference",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "references",
+          "name": "References",
+          "type": {
+            "name": "list.single_line_text_field"
+          }
+        },
+        {
+          "key": "suggested_value_string",
+          "name": "Suggested Value String",
+          "type": {
+            "name": "multi_line_text_field"
+          }
+        },
+        {
+          "key": "suggested_value_string_list",
+          "name": "Suggested Value String List",
+          "type": {
+            "name": "list.single_line_text_field"
+          }
+        },
+        {
+          "key": "suggested_value_boolean",
+          "name": "Suggested Value Boolean",
+          "type": {
+            "name": "boolean"
+          }
+        },
+        {
+          "key": "suggested_value_number",
+          "name": "Suggested Value Number",
+          "type": {
+            "name": "number_decimal"
+          }
+        },
+        {
+          "key": "suggested_value_reference",
+          "name": "Suggested Value Reference",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        },
+        {
+          "key": "suggested_references",
+          "name": "Suggested References",
+          "type": {
+            "name": "list.single_line_text_field"
+          }
+        },
+        {
+          "key": "suggestion_state",
+          "name": "Suggestion State",
+          "type": {
+            "name": "single_line_text_field"
+          }
+        }
+      ]
+    }
+  ],
+  "entries": {
+    "shopify--drinkware-material": [
+      {
+        "handle": "ceramic",
+        "displayName": "Ceramic",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Ceramic"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/20719"
+          }
+        }
+      },
+      {
+        "handle": "glass",
+        "displayName": "Glass",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Glass"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/20720"
+          }
+        }
+      }
+    ],
+    "shopify--color-pattern": [
+      {
+        "handle": "blue",
+        "displayName": "Blue",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Blue"
+          },
+          "color": {
+            "type": "color",
+            "value": "#005BD3"
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/2\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2874"
+          }
+        }
+      },
+      {
+        "handle": "gold",
+        "displayName": "Gold",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Gold"
+          },
+          "color": {
+            "type": "color",
+            "value": "#D49A06"
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/4\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2874"
+          }
+        }
+      },
+      {
+        "handle": "floral",
+        "displayName": "Floral",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Floral"
+          },
+          "color": {
+            "type": "color",
+            "value": null
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/2865\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2871"
+          }
+        }
+      },
+      {
+        "handle": "clear",
+        "displayName": "Clear",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Clear"
+          },
+          "color": {
+            "type": "color",
+            "value": "#FFFFFF"
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/17\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2874"
+          }
+        }
+      },
+      {
+        "handle": "white",
+        "displayName": "White",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "White"
+          },
+          "color": {
+            "type": "color",
+            "value": "#FFFFFF"
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/3\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2874"
+          }
+        }
+      },
+      {
+        "handle": "brown",
+        "displayName": "Brown",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Brown"
+          },
+          "color": {
+            "type": "color",
+            "value": "#9A5630"
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/7\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2874"
+          }
+        }
+      },
+      {
+        "handle": "black",
+        "displayName": "Black",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Black"
+          },
+          "color": {
+            "type": "color",
+            "value": "#000000"
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/1\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2874"
+          }
+        }
+      },
+      {
+        "handle": "striped",
+        "displayName": "Striped",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Striped"
+          },
+          "color": {
+            "type": "color",
+            "value": null
+          },
+          "image": {
+            "type": "file_reference",
+            "value": null
+          },
+          "color_taxonomy_reference": {
+            "type": "list.product_taxonomy_value_reference",
+            "value": "[\"gid://shopify/TaxonomyValue/2865\"]"
+          },
+          "pattern_taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/2875"
+          }
+        }
+      }
+    ],
+    "shopify--drinkware-shape": [
+      {
+        "handle": "round",
+        "displayName": "Round",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Round"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/26087"
+          }
+        }
+      },
+      {
+        "handle": "tapered",
+        "displayName": "Tapered",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Tapered"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/26089"
+          }
+        }
+      }
+    ],
+    "shopify--style": [
+      {
+        "handle": "traditional",
+        "displayName": "Traditional",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Traditional"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/19494"
+          }
+        }
+      },
+      {
+        "handle": "classic",
+        "displayName": "Classic",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Classic"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/19674"
+          }
+        }
+      }
+    ],
+    "shopify--decoration-material": [
+      {
+        "handle": "wood",
+        "displayName": "Wood",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Wood"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/16974"
+          }
+        }
+      },
+      {
+        "handle": "metal",
+        "displayName": "Metal",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Metal"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/16960"
+          }
+        }
+      },
+      {
+        "handle": "paper",
+        "displayName": "Paper",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Paper"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/16962"
+          }
+        }
+      },
+      {
+        "handle": "glass",
+        "displayName": "Glass",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Glass"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/16955"
+          }
+        }
+      }
+    ],
+    "shopify--card-format": [
+      {
+        "handle": "folded-card",
+        "displayName": "Folded card",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Folded card"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/15649"
+          }
+        }
+      }
+    ],
+    "shopify--invitation-personalization-design": [
+      {
+        "handle": "customizable",
+        "displayName": "Customizable",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Customizable"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/18086"
+          }
+        }
+      }
+    ],
+    "shopify--celebration-type": [
+      {
+        "handle": "wedding",
+        "displayName": "Wedding",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Wedding"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/14894"
+          }
+        }
+      }
+    ],
+    "shopify--item-style": [
+      {
+        "handle": "elegant",
+        "displayName": "Elegant",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Elegant"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/15598"
+          }
+        }
+      },
+      {
+        "handle": "formal",
+        "displayName": "Formal",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Formal"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/10768"
+          }
+        }
+      },
+      {
+        "handle": "modern",
+        "displayName": "Modern",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Modern"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/18043"
+          }
+        }
+      },
+      {
+        "handle": "minimalist",
+        "displayName": "Minimalist",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Minimalist"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/8511"
+          }
+        }
+      },
+      {
+        "handle": "rustic",
+        "displayName": "Rustic",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Rustic"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/7891"
+          }
+        }
+      }
+    ],
+    "shopify--personalization-design": [
+      {
+        "handle": "customizable",
+        "displayName": "Customizable",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Customizable"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/18051"
+          }
+        }
+      }
+    ],
+    "shopify--theme": [
+      {
+        "handle": "romantic",
+        "displayName": "Romantic",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Romantic"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/7910"
+          }
+        }
+      },
+      {
+        "handle": "floral",
+        "displayName": "Floral",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Floral"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/17407"
+          }
+        }
+      },
+      {
+        "handle": "art",
+        "displayName": "Art",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Art"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/7722"
+          }
+        }
+      },
+      {
+        "handle": "holidays",
+        "displayName": "Holidays",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Holidays"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/8268"
+          }
+        }
+      }
+    ],
+    "shopify--mounting-hardware": [
+      {
+        "handle": "free-standing",
+        "displayName": "Free-standing",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Free-standing"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/20028"
+          }
+        }
+      }
+    ],
+    "shopify--frame-style": [
+      {
+        "handle": "modern",
+        "displayName": "Modern",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Modern"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/24018"
+          }
+        }
+      },
+      {
+        "handle": "framed",
+        "displayName": "Framed",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Framed"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/24017"
+          }
+        }
+      }
+    ],
+    "shopify--artwork-frame-material": [
+      {
+        "handle": "wood",
+        "displayName": "Wood",
+        "fields": {
+          "label": {
+            "type": "single_line_text_field",
+            "value": "Wood"
+          },
+          "taxonomy_reference": {
+            "type": "product_taxonomy_value_reference",
+            "value": "gid://shopify/TaxonomyValue/20457"
+          }
+        }
+      }
+    ],
+    "shopify--knowledge-base-fact": [
+      {
+        "handle": "business_dna_business_overview",
+        "displayName": "Description",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "business_dna_business_overview"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "basic_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Description"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": "The Writing Letters is a specialized calligraphy and engraving business founded by Sakshi Barmecha Kothari in 2020. Transforming personal messages into tangible art, they offer handwritten letters, engraved gifts, and wedding invitations. The brand emphasizes the emotional value of handmade imperfections and storytelling through ink and engraving, serving customers across India with made-to-order personalized products and workshops."
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "target_audience",
+        "displayName": "Target audience",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "target_audience"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "basic_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Target audience"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": "Individuals seeking personalized gifts for special occasions, couples planning weddings, and calligraphy enthusiasts."
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "business_dna_brand_values",
+        "displayName": "Brand values",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "business_dna_brand_values"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "brand_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Brand values"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": "[\"emotional connection\",\"personal craftsmanship\",\"unique storytelling\",\"celebrating moments\",\"handmade quality\",\"customer intimacy\"]"
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "business_dna_brand_aesthetic",
+        "displayName": "Style and aesthetic",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "business_dna_brand_aesthetic"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "brand_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Style and aesthetic"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": "[\"handcrafted\",\"emotional\",\"personalized\",\"elegant\",\"artistic\",\"custom\",\"warm\",\"intimate\"]"
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "brand_info_main_brands",
+        "displayName": "Key brands",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "brand_info_main_brands"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "brand_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Key brands"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": "[\"The Writing Letters\"]"
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": "[\"https://thewritingletters.in\"]"
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "business_info_start_year",
+        "displayName": "Year founded",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "business_info_start_year"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "basic_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Year founded"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": "2020.0"
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": "[\"https://thewritingletters.in\"]"
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "second_hand_info_is_second_hand",
+        "displayName": "Sells second-hand products",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "second_hand_info_is_second_hand"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "brand_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Sells second-hand products"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": "[\"https://thewritingletters.in/products/foiled-diary\",\"https://thewritingletters.in\"]"
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "gift_services_info_gift_wrapping_available",
+        "displayName": "Gift wrapping",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "gift_services_info_gift_wrapping_available"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "gift_services_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Gift wrapping"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "gift_services_info_gift_receipts_available",
+        "displayName": "Gift receipts",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "gift_services_info_gift_receipts_available"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "gift_services_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Gift receipts"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "gift_services_info_gift_cards_available",
+        "displayName": "Gift cards",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "gift_services_info_gift_cards_available"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "gift_services_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "storefront"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Gift cards"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": "[\"https://thewritingletters.in\"]"
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "privacy_policy",
+        "displayName": "Privacy policy",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "privacy_policy"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "true"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "company_policies_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "admin"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Privacy policy"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": "shopify://policies/privacy-policy"
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "customer_service_info_physical_address",
+        "displayName": "Address",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "customer_service_info_physical_address"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "true"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "customer_service_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "admin"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Address"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": "shopify://shop/address"
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "delivery_countries",
+        "displayName": "Delivery countries",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "delivery_countries"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "true"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "shipping_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": "admin"
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Delivery countries"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": "shopify://shop/shipping-countries"
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      },
+      {
+        "handle": "gift_services_info_bridal_registry_available",
+        "displayName": "Gift registry",
+        "fields": {
+          "external_id": {
+            "type": "id",
+            "value": "gift_services_info_bridal_registry_available"
+          },
+          "published": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "category": {
+            "type": "single_line_text_field",
+            "value": "gift_services_info"
+          },
+          "source": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "title": {
+            "type": "single_line_text_field",
+            "value": "Gift registry"
+          },
+          "value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "value_boolean": {
+            "type": "boolean",
+            "value": null
+          },
+          "value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "references": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_string": {
+            "type": "multi_line_text_field",
+            "value": null
+          },
+          "suggested_value_string_list": {
+            "type": "list.single_line_text_field",
+            "value": null
+          },
+          "suggested_value_boolean": {
+            "type": "boolean",
+            "value": "false"
+          },
+          "suggested_value_number": {
+            "type": "number_decimal",
+            "value": null
+          },
+          "suggested_value_reference": {
+            "type": "single_line_text_field",
+            "value": null
+          },
+          "suggested_references": {
+            "type": "list.single_line_text_field",
+            "value": "[\"https://thewritingletters.in\"]"
+          },
+          "suggestion_state": {
+            "type": "single_line_text_field",
+            "value": null
+          }
+        }
+      }
+    ]
+  }
+}

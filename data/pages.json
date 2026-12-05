@@ -1,0 +1,22 @@
+{
+  "pages": [
+    {
+      "handle": "contact",
+      "title": "Contact",
+      "summary": "",
+      "body": "",
+      "published": true,
+      "publishedAt": "2025-10-22T06:15:16Z",
+      "template": "contact"
+    },
+    {
+      "handle": "about",
+      "title": "About",
+      "summary": "",
+      "body": "",
+      "published": true,
+      "publishedAt": "2025-10-23T15:00:46Z",
+      "template": "about-us-v3"
+    }
+  ]
+}

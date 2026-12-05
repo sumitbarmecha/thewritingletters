@@ -1,0 +1,203 @@
+/* Overrides and additions for the static version. css/base.css is auto-built from the live theme; edit here instead. */
+
+/* Mount points must not create a box, otherwise the sticky header/announcement bar stops working */
+#site-announcement,
+#site-header,
+#site-footer { display: contents; }
+
+/* Grey placeholder shows where an image is still missing (keeps the aspect ratio of the real image) */
+.image-content__image-wrapper,
+.product-card__image,
+.collection-hero,
+.product__photo-wrapper,
+.image-wrap { background-color: #efece8; }
+
+.slideshow__slide { background-color: #36587e; }
+
+/* Logo keeps its space before the file is added (width/height attributes on the <img> give it the 710x132 ratio) */
+.col-logo { min-width: 0; }
+.site-header__logo-link { display: block; }
+.site-header__logo img { display: block; max-width: 100%; aspect-ratio: 710 / 132; height: auto; }
+
+/* (the header is built in js/core.js renderHeader(); its styles are at the end of this file) */
+
+/* ---------- Search overlay ---------- */
+.twl-search { position: fixed; inset: 0; z-index: 10000; }
+.twl-search[hidden] { display: none; }
+.twl-search__backdrop { position: absolute; inset: 0; background: rgba(0, 0, 0, .45); }
+.twl-search__panel { position: relative; z-index: 2; background: #fff; padding: 22px 0 18px; max-height: 80vh; overflow-y: auto; box-shadow: 0 6px 24px rgba(0, 0, 0, .12); }
+.twl-search .search__input { border: 0; border-bottom: 1px solid rgba(var(--color-body-text-rgb, 0, 42, 65), .3); background: transparent; font-size: 20px; outline: 0; border-radius: 0; }
+.twl-search .field { position: relative; margin-top: 12px; }
+.twl-search .search__button { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
+.twl-search .search__button svg { fill:none } 
+.twl-search .search-modal__close-button { background: none; font-size: 18px; cursor: pointer; }
+.twl-search__results { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 24px; }
+.twl-search__item { display: flex; align-items: center; gap: 14px; padding: 8px 0; color: inherit; text-decoration: none; }
+.twl-search__item:hover { opacity: .75; }
+.twl-search__thumb { width: 56px; height: 56px; flex: 0 0 56px; background: #efece8; overflow: hidden; }
+.twl-search__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.twl-search__title { font-size: 16px; }
+.twl-search__empty { grid-column: 1 / -1; margin: 8px 0 0; }
+html.twl-search-open { overflow: hidden; }
+
+/* ---------- Carousels built with Swiper but styled like the theme's slick ones ---------- */
+.twl-quotes { overflow: hidden; }
+.twl-quotes .swiper-slide { height: auto; padding: 0 15px; box-sizing: border-box; }
+.twl-quotes .quote__slide-wrapper { height: 100%; }
+
+/* =====================================================================
+   HEADER  (markup: js/core.js renderHeader)
+   mobile : search | logo | menu          desktop: nav | logo | search + WhatsApp CTA
+   ===================================================================== */
+.twl-site-header { background: #fff; border-bottom: 1px solid rgba(0, 42, 65, .07); transition: box-shadow .3s ease, background-color .3s ease; }
+.twl-site-header.is-scrolled { box-shadow: 0 10px 28px -18px rgba(0, 42, 65, .35); }
+.twl-header, .twl-nav, .twl-nav__list, .twl-nav__item--mega { position: static; }
+.twl-header { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; column-gap: 12px; min-height: 62px; padding: 6px 14px; }
+.twl-header__side { display: flex; align-items: center; min-width: 0; }
+.twl-header__left { justify-content: flex-start; }
+.twl-header__right { justify-content: flex-end; gap: 8px; }
+.twl-header__logo { width: clamp(150px, 46vw, 210px); padding: 0; min-width: 0; }
+.twl-header__logo .site-header__logo { display: block; width: 100%; }
+.twl-icon-btn { display: inline-flex; align-items: center; justify-content: center; padding: 9px; background: none; border: 0; color: #002a41; line-height: 0; cursor: pointer; transition: color .2s ease, transform .2s ease; }
+.twl-icon-btn:hover { color: #1e4342; }
+.twl-icon-btn svg { width: 24px; height: 24px; fill:none }
+
+/* the mobile / desktop split (the theme's own breakpoint: 992px) */
+.twl-only-desktop { display: none !important; }
+@media (min-width: 992px) {
+  .twl-only-mobile { display: none !important; }
+  .twl-only-desktop { display: flex !important; }
+  .twl-nav.twl-only-desktop { display: block !important; }
+  .twl-header { min-height: 84px; padding: 0 32px; column-gap: 28px; }
+  .twl-header__logo { width: 200px; }
+  .twl-header__right { gap: 14px; }
+}
+@media (min-width: 1200px) {
+  .twl-header { padding: 0 48px; column-gap: 40px; }
+  .twl-header__logo { width: 267px; }
+}
+
+/* ---- desktop navigation ---- */
+.twl-nav__list { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.twl-nav__link {
+  position: relative; display: inline-flex; align-items: center; gap: 8px; height: 84px; padding: 0 12px;
+  background: none; border: 0; border-radius: 0; cursor: pointer; text-decoration: none;
+  font: 500 12px/1 var(--g-font-2, Jost, sans-serif); letter-spacing: .16em; text-transform: uppercase; color: #002a41;
+  transition: color .25s ease;
+}
+.twl-nav__link::after {
+  content: ""; position: absolute; left: 12px; right: 12px; bottom: 29px; height: 1px; background: currentColor;
+  transform: scaleX(0); transform-origin: center; transition: transform .4s cubic-bezier(.22, .61, .36, 1);
+}
+.twl-nav__link:hover, .twl-nav__item.is-open > .twl-nav__link { color: #1e4342; }
+.twl-nav__link:hover::after, .twl-nav__item.is-current > .twl-nav__link::after, .twl-nav__item.is-open > .twl-nav__link::after { transform: scaleX(1); }
+.twl-nav__link:focus-visible { outline: 1px solid #1e4342; outline-offset: -6px; }
+.twl-nav__caret { width: 9px; height: 6px; transition: transform .3s ease; }
+.twl-nav__item.is-open .twl-nav__caret { transform: rotate(180deg); }
+@media (min-width: 992px) and (max-width: 1199px) {
+  .twl-nav__link { padding: 0 8px; letter-spacing: .1em; font-size: 11.5px; }
+  .twl-nav__link::after { left: 8px; right: 8px; }
+}
+
+/* ---- WhatsApp call-to-action ---- */
+.twl-cta {
+  align-items: center; gap: 10px; padding: 13px 24px; border: 1px solid #1e4342; border-radius: 999px;
+  background: #1e4342; color: #fff !important; text-decoration: none; white-space: nowrap;
+  font: 500 11.5px/1 var(--g-font-2, Jost, sans-serif); letter-spacing: .16em; text-transform: uppercase;
+  box-shadow: 0 10px 22px -14px rgba(30, 67, 66, .9);
+  transition: background-color .3s ease, color .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+.twl-cta__icon { width: 17px; height: 17px; flex: 0 0 17px; }
+.twl-cta:hover { background: #fff; color: #1e4342 !important; transform: translateY(-1px); box-shadow: 0 14px 26px -14px rgba(30, 67, 66, .7); }
+.twl-cta:focus-visible { outline: 2px solid #1e4342; outline-offset: 3px; }
+@media (min-width: 992px) and (max-width: 1199px) { .twl-cta { padding: 12px 16px; letter-spacing: .1em; } }
+
+/* ---- "Collections" mega panel ---- */
+.twl-mega {
+  position: absolute; left: 0; right: 0; top: 100%; z-index: 30; background: #fff; border-top: 1px solid rgba(0, 42, 65, .07);
+  box-shadow: 0 46px 60px -44px rgba(0, 42, 65, .45);
+  opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(10px);
+  transition: opacity .3s ease, transform .4s cubic-bezier(.22, .61, .36, 1), visibility 0s linear .4s;
+}
+.twl-nav__item.is-open > .twl-mega { opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition-delay: 0s; }
+.twl-mega__inner { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 56px; align-items: start; max-width: 1380px; margin: 0 auto; padding: 38px 48px 46px; }
+.twl-mega__eyebrow { display: block; font: 500 11px/1 var(--g-font-2, Jost, sans-serif); letter-spacing: .3em; text-transform: uppercase; color: #6f8281; }
+.twl-mega__lead { margin: 16px 0 12px; font-family: var(--g-font-1, Cormorant, serif); font-size: 36px; line-height: 1.08; color: #1e4342; }
+.twl-mega__text { margin: 0; font-size: 14px; line-height: 1.75; color: #5f6c79; }
+.twl-mega__link { display: inline-block; margin-top: 20px; padding-bottom: 4px; border-bottom: 1px solid #1e4342; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #1e4342; text-decoration: none; transition: letter-spacing .3s ease; }
+.twl-mega__link:hover { letter-spacing: .2em; color: #1e4342; }
+.twl-mega__grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px; margin: 0; padding: 0; list-style: none; }
+.twl-mega__card { display: block; color: #1e4342; text-decoration: none; }
+.twl-mega__img { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: #efece8; }
+.twl-mega__img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.22, .61, .36, 1); }
+.twl-mega__card:hover .twl-mega__img img { transform: scale(1.07); }
+.twl-mega__name { display: block; margin-top: 14px; font-family: var(--g-font-1, Cormorant, serif); font-size: 21px; line-height: 1.12; color: #1e4342; }
+.twl-mega__more { display: block; margin-top: 6px; font-size: 10.5px; letter-spacing: .24em; text-transform: uppercase; color: #8a9897; transition: color .3s ease, letter-spacing .3s ease; }
+.twl-mega__card:hover .twl-mega__more { color: #1e4342; letter-spacing: .3em; }
+@media (min-width: 992px) and (max-width: 1279px) {
+  .twl-mega__inner { grid-template-columns: minmax(0, 1fr); padding: 30px 32px 38px; }
+  .twl-mega__intro { display: none; }
+  .twl-mega__grid { gap: 14px; }
+  .twl-mega__name { font-size: 18px; }
+}
+
+/* the same nav links, in the HTML source for crawlers that don't run JavaScript (replaced by the header above) */
+.twl-static-nav { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* Server-rendered copy that is swapped for the interactive page as soon as the script runs */
+.twl-prerender { padding: 56px 0 72px; }
+.twl-prerender ul { padding-left: 1.1em; }
+
+/* =====================================================================
+   COLLECTION BANNER: darker overlay so the white title/description stays readable on any photo
+   ===================================================================== */
+.collection-hero::before {
+  background: linear-gradient(180deg, rgba(12, 28, 28, .66) 0%, rgba(12, 28, 28, .56) 45%, rgba(12, 28, 28, .72) 100%);
+}
+.collection-hero__title, .collection-hero__description, .collection-hero__description p { color: #fff; text-shadow: 0 2px 22px rgba(0, 0, 0, .35); }
+.collection-hero__description { max-width: 880px; margin-left: auto; margin-right: auto; padding-left: 0 !important; padding-right: 0 !important; line-height: 1.8; }
+@media (max-width: 767px) { .collection-hero__description { padding-left: 8px !important; padding-right: 8px !important; font-size: 15px; } }
+/* in-page anchors for the header menu: land below the sticky header */
+.twl-anchor{display:block;position:relative;top:-110px;height:0;visibility:hidden;pointer-events:none}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* theme sets svg{fill:currentcolor}; stroke-only icons (hamburger, drawer close) need it reset */
+.twl-icon-btn[data-open-drawer] svg, .twl-icon-btn[data-open-drawer] svg path, .drawer__close svg, .drawer__close svg path { fill: none; stroke: currentColor; }
+
+/* =====================================================================
+   CAROUSEL CONTROLS  (js/core.js TWL.slider): used by every Swiper on the site
+   thin progress bar on the left, round outline arrows on the right
+   ===================================================================== */
+.twl-slider-ui { display: flex; align-items: center; gap: 28px; margin-top: 28px; width: 100%; flex: 0 0 100%; }
+.twl-slider-ui.is-hidden { display: none; }
+.twl-slider-ui .twl-slider-bar { position: relative; flex: 1 1 auto; height: 1px; margin: 0; border-radius: 0; background: rgba(0, 42, 65, .22); cursor: pointer; touch-action: none; }
+.twl-slider-ui .twl-slider-bar .swiper-scrollbar-drag { position: absolute; top: -1px; left: 0; height: 3px; border-radius: 0; background: var(--g-color-heading, #002a41); cursor: grab; }
+/* a bigger invisible hit area so the 1px line is easy to grab */
+.twl-slider-ui .twl-slider-bar::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; bottom: -10px; }
+.twl-slider-arrows { display: flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+.twl-arrow {
+  width: 38px; height: 38px; padding: 0; display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--g-color-heading, #002a41); border-radius: 50%; background: transparent; color: var(--g-color-heading, #002a41);
+  cursor: pointer; transition: background .25s ease, color .25s ease, border-color .25s ease, opacity .25s ease;
+}
+.twl-arrow svg { width: 16px; height: 16px; display: block; }
+.twl-arrow svg, .twl-arrow svg path { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.twl-arrow:hover:not(.is-disabled) { background: var(--g-color-heading, #002a41); color: #fff; }
+.twl-arrow:focus-visible { outline: 2px solid var(--g-color-heading, #002a41); outline-offset: 3px; }
+.twl-arrow.is-disabled { opacity: .35; border-color: rgba(0, 42, 65, .45); cursor: default; pointer-events: none; }
+@media (max-width: 767px) {
+  .twl-slider-ui { gap: 20px; margin-top: 22px; }
+  .twl-arrow { width: 34px; height: 34px; }
+}
+/* inside the product-page testimonial row (flex) the controls sit on their own line */
+.twl-quotes-single .twl-quote-swiper { flex: 0 0 100%; max-width: 100%; }
+.twl-quotes-single .twl-slider-ui { padding: 0 15px; }
+/* engraving cards: spacing now comes from Swiper, not the old grid row */
+.twl-engraving { overflow: hidden; }
+.twl-engraving .swiper-slide { height: auto; }
+/* phones: the next card peeks in from the screen edge (like the reference), nothing spills sideways */
+@media (max-width: 767px) {
+  #shopify-section-template--19461238521994__grid_banner_r7TFLb { overflow-x: hidden; }
+  .twl-engraving { overflow: visible; }
+}

@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+# Build/working files and unfinished templates
+Disallow: /scripts/
+Disallow: /export/
+Disallow: /_ref/
+Disallow: /collection.html
+Disallow: /product.html
+Disallow: /404.html
+
+Sitemap: https://thewritingletters.in/sitemap.xml

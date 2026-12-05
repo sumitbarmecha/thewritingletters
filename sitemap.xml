@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://thewritingletters.in/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/engraved-gifts/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/collections/glassengraving.png</image:loc><image:title>Engraved Gifts</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/handwritten-letters/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/collections/IMG_8785.jpg</image:loc><image:title>Handwritten Letters</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/signage-nameplates/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/collections/IMG_6926.jpg</image:loc><image:title>Signage &amp; Nameplates</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/wedding-invites/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/collections/546278095_18071708537328292_2589177018074542687_n_1.jpg</image:loc><image:title>Wedding Invites</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/floral-art-1/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/collections/IMG_2276_6af537c6-6ae4-4b40-baca-3c41a2dcdd18.jpg</image:loc><image:title>Floral Art</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/gold-foiling-items/</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/collections/475420329_18052647908328292_3489654255105113968_n.jpg</image:loc><image:title>Gold Foiling Items</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/collections/trendy-collections/</loc>
+    <lastmod>2025-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/personalized-coffee-mug/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_3370.avif</image:loc><image:title>Personalized Coffee Mug</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_7033.png</image:loc><image:title>Personalized Coffee Mug</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/554922076_18073913513328292_4088952290678894396_n.jpg</image:loc><image:title>Personalized Coffee Mug</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://thewritingletters.in/assets/images/products/731bdb5e68b34a3e87b477778dddea64.thumbnail.0000000000.jpg</video:thumbnail_loc><video:title>Personalized Coffee Mug - The Writing Letters</video:title><video:description>Hand-engraved premium coffee mug personalised with your name, initials or monogram in elegant calligraphy. Made to order and delivered across India.</video:description><video:content_loc>https://thewritingletters.in/assets/videos/731bdb5e68b34a3e87b477778dddea64.mp4</video:content_loc></video:video>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/signature-wine-glass/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/500949845_2566867983650309_379713342418934021_n.jpg</image:loc><image:title>Signature Wine Glass</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/476814753_18051273821328292_3733274003896649062_n.jpg</image:loc><image:title>Signature Wine Glass</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/500728760_1761952174664477_7218361277634501983_n.jpg</image:loc><image:title>Signature Wine Glass</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/custom-whisky-glass/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/353074929_2100544390285531_3406088091097339887_n.jpg</image:loc><image:title>Custom Whisky Glass</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_5032.jpg</image:loc><image:title>Custom Whisky Glass</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/engraved-shot-glass/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/498538666_1341165540505834_2323639762940738061_n.jpg</image:loc><image:title>Engraved Shot Glass</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/perfume-bottle-engraving/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_9527.avif</image:loc><image:title>Perfume Bottle Engraving</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_3318.avif</image:loc><image:title>Perfume Bottle Engraving</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://thewritingletters.in/assets/images/products/567baa9794de401c83b1514858d975c2.thumbnail.0000000000.jpg</video:thumbnail_loc><video:title>Perfume Bottle Engraving - The Writing Letters</video:title><video:description>Transform a luxury fragrance into a personal treasure with hand-engraved perfume bottle personalisation: a name, date or message. Delivered across India.</video:description><video:content_loc>https://thewritingletters.in/assets/videos/567baa9794de401c83b1514858d975c2.mp4</video:content_loc></video:video>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/engraved-jewelry-trinket-box/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/527351001_18068203148328292_1510298496829935610_n.jpg</image:loc><image:title>Engraved jewellery  Box</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/502051745_9722077207911293_8668841796494197283_n.jpg</image:loc><image:title>Engraved jewellery  Box</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/503262781_1775158919766316_6654201926276185276_n.jpg</image:loc><image:title>Engraved jewellery  Box</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/golden-glare-champagne-flute/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/503045071_710935538288827_4062554884498872866_n.jpg</image:loc><image:title>Golden Glare Champagne Flutes</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/497447276_18060010850328292_631427988655512807_n.jpg</image:loc><image:title>Golden Glare Champagne Flutes</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/467974096_18042663065328292_2711299629768916755_n.jpg</image:loc><image:title>Golden Glare Champagne Flutes</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://thewritingletters.in/assets/images/products/16a134fec45341cd852ad1707db15d0c.thumbnail.0000000000.jpg</video:thumbnail_loc><video:title>Golden Glare Champagne Flutes - The Writing Letters</video:title><video:description>Hand-engraved champagne flutes with your names, initials or a special date. A cherished toast set for weddings and anniversaries, delivered across India.</video:description><video:content_loc>https://thewritingletters.in/assets/videos/16a134fec45341cd852ad1707db15d0c.mp4</video:content_loc></video:video>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/personalized-beer-mug/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/347237749_1305340393731648_700501220170785325_n.jpg</image:loc><image:title>Personalized Beer Mugs</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/engraved-tea-cup/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/527306584_18067814081328292_8113438880923988610_n.jpg</image:loc><image:title>Engraved Tea Cup</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/496500155_18059787776328292_3893876423681524860_n.jpg</image:loc><image:title>Engraved Tea Cup</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/wooden-nameplate/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/348634105_966258054524264_2746092318850988112_n.jpg</image:loc><image:title>Wooden Nameplate</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_0496.heic</image:loc><image:title>Wooden Nameplate</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsAppImage2025-12-05at22.59.31_4856436d.jpg</image:loc><image:title>Wooden Nameplate</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsAppImage2025-12-05at22.59.29_87b105bf.jpg</image:loc><image:title>Wooden Nameplate</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/glass-frame-invite/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_6412.avif</image:loc><image:title>Glass Frame Invite</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/542233529_18071211050328292_1465000211727077072_n.jpg</image:loc><image:title>Glass Frame Invite</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/letter-in-envelope/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_3032.avif</image:loc><image:title>Letter in Envelope</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_2448.avif</image:loc><image:title>Letter in Envelope</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/scroll-box-letter/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_3757.avif</image:loc><image:title>Scroll Box Letter</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/561356922_18075739163328292_4319780728863435790_n.jpg</image:loc><image:title>Scroll Box Letter</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/foiled-bag-tags/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_7044.avif</image:loc><image:title>Foiled Bag Tags</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/foiled-diary/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/475420329_18052647908328292_3489654255105113968_n.jpg</image:loc><image:title>Foiled Diary</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/503026617_1051771583555982_6242563897892881139_n.jpg</image:loc><image:title>Foiled Diary</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/engraved-scroll-box-invitation/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_3757.avif</image:loc><image:title>Engraved Scroll Box Invitation</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/acrylic-nameplate/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_1817.jpg</image:loc><image:title>Acrylic Nameplate</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/glass-nameplate/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/glass_nameplate.jpg</image:loc><image:title>Glass Nameplate</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/wooden-box-wedding-invites/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/470901844_18046361714328292_7414256367330453687_n.jpg</image:loc><image:title>Wooden Box Wedding Invites</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_4793.jpg</image:loc><image:title>Wooden Box Wedding Invites</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/handpainted-beauty/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_4314.avif</image:loc><image:title>Floral art frame</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_4312.jpg</image:loc><image:title>Floral art frame</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/metallic-waterbottles/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_2698.jpg</image:loc><image:title>Metallic waterbottles</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_4940.jpg</image:loc><image:title>Metallic waterbottles</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/472503261_18047681729328292_1855136481241472685_n.jpg</image:loc><image:title>Metallic waterbottles</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsApp_Image_2026-02-07_at_12.39.00_PM.jpg</image:loc><image:title>Metallic waterbottles</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/floral-glass-frames/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/467869813_18042657326328292_713970879846543091_n.jpg</image:loc><image:title>Floral glass frames</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/499995027_1340832017019995_347438928554636679_n.jpg</image:loc><image:title>Floral glass frames</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/500612713_1215492450121440_8138731943386461281_n.jpg</image:loc><image:title>Floral glass frames</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/wood-engraving/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/trinkettray.png</image:loc><image:title>Wood Engraving</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/474709235_18049233704328292_8841082028752998705_n.jpg</image:loc><image:title>Wood Engraving</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsApp_Image_2026-02-07_at_12.39.01_PM_1.jpg</image:loc><image:title>Wood Engraving</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/postcards/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_3674.jpg</image:loc><image:title>Postcards</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/IMG_1241.jpg</image:loc><image:title>Postcards</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://thewritingletters.in/products/wedding-invitation-card/</loc>
+    <lastmod>2026-02-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsAppImage2025-12-05at23.01.38_0a1f3402.jpg</image:loc><image:title>Envelope Invites</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsAppImage2025-12-05at23.01.37_bb309468.jpg</image:loc><image:title>Envelope Invites</image:title></image:image>
+    <image:image><image:loc>https://thewritingletters.in/assets/images/products/WhatsAppImage2025-12-05at23.01.38_6ef77668.jpg</image:loc><image:title>Envelope Invites</image:title></image:image>
+  </url>
+</urlset>

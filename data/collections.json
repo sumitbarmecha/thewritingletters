@@ -1,0 +1,205 @@
+{
+  "collections": [
+    {
+      "handle": "engraved-gifts",
+      "title": "Engraved Gifts",
+      "description": "<p>Every engraving is a whisper of your story, etched onto gifts meant to be held close. Perfect for milestones, memories, and all the love you wish to preserve.</p>",
+      "image": "assets/images/collections/glassengraving.png",
+      "inMenu": true,
+      "products": [
+        "signature-wine-glass",
+        "personalized-coffee-mug",
+        "metallic-waterbottles",
+        "wood-engraving",
+        "perfume-bottle-engraving",
+        "engraved-jewelry-trinket-box",
+        "custom-whisky-glass",
+        "engraved-shot-glass",
+        "golden-glare-champagne-flute",
+        "personalized-beer-mug",
+        "engraved-tea-cup",
+        "engraved-scroll-box-invitation"
+      ],
+      "sortOrder": "MANUAL",
+      "smart": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "engravedGifts"
+          }
+        ]
+      },
+      "updatedAt": "2026-06-06T18:09:49Z",
+      "imageInfo": {
+        "width": 3500,
+        "height": 3500,
+        "alt": "Engraved Gifts"
+      }
+    },
+    {
+      "handle": "handwritten-letters",
+      "title": "Handwritten Letters",
+      "description": "<p>Where words become heirlooms when written by hand, capturing emotion in every curve. A thoughtful gesture of love, nostalgia, and artistry.</p>",
+      "image": "assets/images/collections/IMG_8785.jpg",
+      "inMenu": true,
+      "products": [
+        "postcards",
+        "scroll-box-letter",
+        "letter-in-envelope"
+      ],
+      "sortOrder": "BEST_SELLING",
+      "smart": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "handwrittenLetter"
+          }
+        ]
+      },
+      "updatedAt": "2026-06-06T18:09:49Z",
+      "imageInfo": {
+        "width": 3024,
+        "height": 3024,
+        "alt": "Handwritten Letters"
+      }
+    },
+    {
+      "handle": "signage-nameplates",
+      "title": "Signage & Nameplates",
+      "description": "<p>Define your space with elegance. Our nameplates in wood, acrylic and frosted glass will surely add charm to your entrance.</p>",
+      "image": "assets/images/collections/IMG_6926.jpg",
+      "inMenu": true,
+      "products": [
+        "glass-nameplate",
+        "acrylic-nameplate",
+        "wooden-nameplate"
+      ],
+      "sortOrder": "BEST_SELLING",
+      "smart": {
+        "appliedDisjunctively": true,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "namePlates"
+          }
+        ]
+      },
+      "updatedAt": "2026-06-06T18:10:02Z",
+      "imageInfo": {
+        "width": 2822,
+        "height": 2822,
+        "alt": "Signage & Nameplates"
+      }
+    },
+    {
+      "handle": "wedding-invites",
+      "title": "Wedding Invites",
+      "description": "<p>Announce your story with grace. From glass frames to scroll boxes, our invites bring together fine craftsmanship and personal emotion for celebrations that feel eternal.</p>",
+      "image": "assets/images/collections/546278095_18071708537328292_2589177018074542687_n_1.jpg",
+      "inMenu": true,
+      "products": [
+        "wedding-invitation-card",
+        "wooden-box-wedding-invites",
+        "engraved-scroll-box-invitation",
+        "glass-frame-invite"
+      ],
+      "sortOrder": "BEST_SELLING",
+      "smart": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "weddingInvites"
+          }
+        ]
+      },
+      "updatedAt": "2026-06-06T18:09:49Z",
+      "imageInfo": {
+        "width": 1799,
+        "height": 1799,
+        "alt": "Wedding Invites"
+      }
+    },
+    {
+      "handle": "floral-art-1",
+      "title": "Floral Art",
+      "description": "<p>The beauty of flowers can brighten any mood even more so when carefully created by hand.</p>\n<p> </p>",
+      "image": "assets/images/collections/IMG_2276_6af537c6-6ae4-4b40-baca-3c41a2dcdd18.jpg",
+      "inMenu": false,
+      "products": [
+        "floral-glass-frames",
+        "handpainted-beauty",
+        "scroll-box-letter"
+      ],
+      "sortOrder": "BEST_SELLING",
+      "smart": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "floralArt"
+          }
+        ]
+      },
+      "updatedAt": "2026-06-06T18:11:30Z",
+      "imageInfo": {
+        "width": 3024,
+        "height": 3024,
+        "alt": "Floral Art"
+      }
+    },
+    {
+      "handle": "gold-foiling-items",
+      "title": "Gold Foiling Items",
+      "description": "<p>Make your leather or faux leather gifts truly special — wallets, bags, tags, belts, journals and more can be customised to add a personal touch.</p>",
+      "image": "assets/images/collections/475420329_18052647908328292_3489654255105113968_n.jpg",
+      "inMenu": false,
+      "products": [
+        "foiled-diary",
+        "foiled-bag-tags"
+      ],
+      "sortOrder": "BEST_SELLING",
+      "smart": {
+        "appliedDisjunctively": false,
+        "rules": [
+          {
+            "column": "TAG",
+            "relation": "EQUALS",
+            "condition": "goldFoiling"
+          }
+        ]
+      },
+      "updatedAt": "2026-06-06T18:11:30Z",
+      "imageInfo": {
+        "width": 1832,
+        "height": 1832,
+        "alt": "Gold Foiling Items"
+      }
+    },
+    {
+      "handle": "trendy-collections",
+      "title": "Trendy Collections",
+      "description": "",
+      "image": null,
+      "inMenu": false,
+      "products": [
+        "postcards",
+        "foiled-diary",
+        "scroll-box-letter",
+        "letter-in-envelope",
+        "glass-frame-invite",
+        "signature-wine-glass",
+        "personalized-coffee-mug"
+      ],
+      "sortOrder": "BEST_SELLING",
+      "updatedAt": "2025-12-02T17:30:33Z"
+    }
+  ]
+}
