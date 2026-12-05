@@ -8,7 +8,7 @@
   function notFound(root) {
     document.title = 'Product not found – The Writing Letters';
     root.innerHTML = '<div class="container text-center py-5 my-5"><h1 class="h2">Product not found</h1>' +
-      '<p class="mt-3"><a class="btn btn-outline" href="/">Back to home</a></p></div>';
+      '<p class="mt-3"><a class="btn btn-outline" href="./">Back to home</a></p></div>';
   }
 
   /* ----- gallery ----- */
@@ -247,7 +247,7 @@
     var bc = TWL.qs('#product-breadcrumb');
     if (bc) bc.innerHTML =
       '<nav class="breadcrumb g-breadcrumb text-left" role="navigation" aria-label="breadcrumbs">' +
-        '<div class="container"><a href="/" title="Home">Home</a> ' +
+        '<div class="container"><a href="./" title="Home">Home</a> ' +
         '<span aria-hidden="true">/</span> ' +
         (col ? '<a href="' + TWL.collectionUrl(col.handle) + '" title="' + TWL.esc(col.title) + '">' + TWL.esc(col.title) + '</a> <span aria-hidden="true">/</span> ' : '') +
         '<span aria-current="page">' + TWL.esc(p.title) + '</span></div>' +

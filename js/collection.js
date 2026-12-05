@@ -20,7 +20,7 @@
   function notFound(root) {
     document.title = 'Collection not found – The Writing Letters';
     root.innerHTML = '<div class="container text-center py-5 my-5"><h1 class="h2">Collection not found</h1>' +
-      '<p class="mt-3"><a class="btn btn-outline" href="/">Back to home</a></p></div>';
+      '<p class="mt-3"><a class="btn btn-outline" href="./">Back to home</a></p></div>';
   }
 
   function render(root, c) {
@@ -36,7 +36,7 @@
         '<div class="collection-banner position-relative">' +
           '<div class="breadcrumbs-collection py-3">' +
             '<nav class="breadcrumbs container-fluid" role="navigation" aria-label="breadcrumbs"><ol class="breadcrumbs__list d-flex">' +
-              '<li class="breadcrumbs__item"><a href="/" title="Home">Home</a><span class="breadcrumb__divider" aria-hidden="true">/</span></li>' +
+              '<li class="breadcrumbs__item"><a href="./" title="Home">Home</a><span class="breadcrumb__divider" aria-hidden="true">/</span></li>' +
               '<li class="breadcrumbs__item"><span class="breadcrumbs__link" aria-current="page">' + TWL.esc(c.title) + '</span></li>' +
             '</ol></nav>' +
           '</div>' +

@@ -201,9 +201,9 @@ function headBlock(o) {
 
 /* ------------------------------------------------- crawlable page fragments */
 function staticNav() {
-  const items = [{ href: '/', label: 'Home' }]
+  const items = [{ href: './', label: 'Home' }]
     .concat(collections.filter((c) => c.inMenu).map((c) => ({ href: collectionPath(c.handle), label: c.title })))
-    .concat([{ href: '/#about', label: 'Our Story' }, { href: '/#contact', label: 'Contact' }]);
+    .concat([{ href: './#about', label: 'Our Story' }, { href: './#contact', label: 'Contact' }]);
   return '<nav class="twl-static-nav" aria-label="Main"><ul>' +
     items.map((i) => '<li><a href="' + esc(i.href) + '">' + esc(i.label) + '</a></li>').join('') + '</ul></nav>';
 }
@@ -215,14 +215,14 @@ function crumbHtml(trail) {
 function collectionFallback(c, copy) {
   const list = (c.products || []).map((h) => P[h]).filter(Boolean);
   return '<div class="container twl-prerender"><div class="text-center">' +
-    crumbHtml([{ name: 'Home', href: '/' }, { name: c.title }]) +
+    crumbHtml([{ name: 'Home', href: './' }, { name: c.title }]) +
     '<h1 class="h1">' + esc(c.title) + '</h1><p>' + esc(copy.description) + '</p></div>' +
     '<ul>' + list.map((p) => '<li><a href="' + esc(productPath(p.handle)) + '">' + esc(p.title) + '</a></li>').join('') + '</ul></div>';
 }
 function productFallback(p, copy) {
   const col = primaryCollection(p);
   const img = firstGalleryImage(p);
-  const trail = [{ name: 'Home', href: '/' }];
+  const trail = [{ name: 'Home', href: './' }];
   if (col) trail.push({ name: col.title, href: collectionPath(col.handle) });
   trail.push({ name: p.title });
   return '<div class="container twl-prerender">' + crumbHtml(trail) +
@@ -426,7 +426,7 @@ function buildHome(tpl) {
 
 function build404(tpl) {
   const content = '<div class="container text-center py-5 my-5"><h1 class="h2">Page not found</h1>' +
-    '<p>The page you are looking for does not exist or has moved.</p><p><a class="btn" href="/">Back to home</a></p></div>';
+    '<p>The page you are looking for does not exist or has moved.</p><p><a class="btn" href="./">Back to home</a></p></div>';
   let out = tpl.replace(/<!--seo:head-->[\s\S]*?<!--\/seo:head-->/, () =>
     '<!--seo:head-->\n  <title>Page not found | ' + esc(BRAND) + '</title>\n  <meta name="robots" content="noindex,follow">\n  <meta name="theme-color" content="' + THEME_COLOR + '">\n  <!--/seo:head-->');
   out = out.replace(/<!--seo:nav-->[\s\S]*?<!--\/seo:nav-->/, '');
